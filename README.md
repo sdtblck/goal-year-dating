@@ -78,6 +78,18 @@ uv run python scripts/lunar_figures.py                 # data for the figures of
 
 The first run computes the six intervals for each day from 626 BCE to 75 CE and saves them in `data/lunar_tables.npz`.
 
+## Publish the report
+
+The workflow `.github/workflows/pages.yml` publishes `report/index.html` to GitHub Pages. It does nothing while the repository is private. To publish, run these commands on a machine where `gh` is logged in as the owner:
+
+```bash
+gh repo edit sdtblck/goal-year-dating --visibility public --accept-visibility-change-consequences
+gh api -X POST repos/sdtblck/goal-year-dating/pages -f build_type=workflow
+gh workflow run pages.yml --repo sdtblck/goal-year-dating
+```
+
+The page is then at https://sdtblck.github.io/goal-year-dating/. After that, each push that changes `report/index.html` publishes the page again.
+
 ## Sources and licences
 
 - Texts: Astronomical Diaries Digital on ORACC (CC0), after H. Hunger and A. Sachs, *Astronomical Diaries and Related Texts from Babylonia*, vols. V and VI.

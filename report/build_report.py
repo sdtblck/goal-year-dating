@@ -435,7 +435,7 @@ def main() -> None:
 </ul>
 
 <h2>Code</h2>
-<p>The code and the result files are at <a href="{_REPO}">{_REPO.removeprefix("https://")}</a> (private repository).</p>
+<p>The code and the result files are at <a href="{_REPO}">{_REPO.removeprefix("https://")}</a>.</p>
 
 <h2>Sources</h2>
 <ul class="sources">
