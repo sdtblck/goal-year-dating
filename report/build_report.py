@@ -348,14 +348,14 @@ def main() -> None:
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dating Babylonian sky records from the Moon</title><style>{Path("page.css").read_text()}</style></head><body><main>
 <h1>Dating Babylonian sky records from the Moon</h1>
-<p class="dek">Eleven undated fragments of Babylonian Goal-Year Texts get a year. Five get it from their Moon measurements.</p>
+<p class="dek">We dated eleven undated fragments of Babylonian Goal-Year Texts. We dated five of them from their Moon measurements.</p>
 <p class="meta">17 December 2026 · draft</p>
 <p class="preface">An AI system (Claude) did this analysis and wrote this report, with direction from a person. Nobody examined the tablets. No specialist has reviewed the results. Corrections are welcome.</p>
 
 <h2>Summary</h2>
 <p class="lead">We found the year of eleven Babylonian tablet fragments that the catalogues list as undated.</p>
 <ul>
-<li><b>Five fragments from the Moon.</b> Each fragment records time intervals between the Moon and the Sun on the horizon. We computed these intervals for each day of seven centuries. For each fragment, one year fits much better than every other year.</li>
+<li><b>Five fragments from the Moon.</b> Each fragment records time intervals between the Moon and the Sun on the horizon. We computed these intervals for each day of seven centuries. For each fragment, we found one year that fits much better than every other year.</li>
 <li><b>Six fragments from copies.</b> Each fragment repeats a passage of a tablet that has a year.</li>
 </ul>
 <p>The lunar method is not new. Huber and Steele published a method of this kind in 2007 for other tablets. Steele wrote then that he hoped someone would apply it to the undated Goal-Year Texts. We found no publication that did so.</p>
@@ -366,7 +366,7 @@ def main() -> None:
 <p>Scholars in Babylon recorded the sky night by night for about 700 years. They wrote on clay tablets in cuneiform script. Most of the tablets are now in the British Museum (museum numbers that start with BM), and most are broken.</p>
 <p>The scholars knew that the sky repeats. Venus returns to almost the same place on the same date after 8 years. Jupiter does so after 71 or 83 years, Mercury after 46, Saturn after 59, Mars after 47 or 79, and the Moon after 18.</p>
 <p>They used this to predict. To prepare for a coming year, a scribe copied the old observations that would repeat in that year onto one tablet. The coming year is the <b>goal year</b>, and the tablet is a <b>Goal-Year Text</b>. A text for goal year G has Venus observations from 8 years before G, Moon observations from 18 years before G, and so on.</p>
-<p>The standard edition (Hunger and Sachs, 2006) has 180 Goal-Year Texts. For 84 of them the goal year is lost, because the part of the tablet that named the years is broken off. To date a fragment means to find its goal year. The goal year gives the year of each observation on the fragment. A scribe probably wrote the tablet shortly before its goal year, but a later copy is possible.</p>
+<p>The standard edition (Hunger and Sachs, 2006) has 180 Goal-Year Texts. For 84 of them the goal year is lost, because the part of the tablet that named the years is broken off. To date a fragment means to find its goal year. When we know the goal year, we also know the year of each observation on the fragment. A scribe probably wrote the tablet shortly before its goal year, but a later copy is possible.</p>
 <p>The scribes counted years in the Seleucid Era (SE). SE&nbsp;1 began in spring 311 BC. A Babylonian year began in spring, so each SE year covers parts of two of our years. For example, SE&nbsp;255 ran from spring 57 BC to spring 56 BC. This report gives both: SE&nbsp;255 (57/56 BC).</p>
 
 <h2>What the scribes measured</h2>
@@ -378,20 +378,20 @@ def main() -> None:
 <ol>
 <li><b>Compute.</b> A program computes the six intervals at Babylon for each day from 626 BC to AD 75.</li>
 <li><b>Compare.</b> For each candidate goal year, the program compares the intervals on the fragment with the computed intervals. The Moon data for a goal-year month come from 223 months earlier, which is about 18 years.</li>
-<li><b>Score.</b> Each year gets a score. A close fit gives a high score. The program allows for scribal errors: a few bad values do not ruin a year.</li>
+<li><b>Score.</b> The program gives each year a score. The score is high when the fit is close. The program allows for scribal errors: a few bad values do not ruin a year.</li>
 </ol>
 <p>The <b>margin</b> is the score of the best year minus the score of the second-best year. A large margin means that one year is alone at the top. We searched the goal years SE&nbsp;50 to 260 (262 to 51 BC). The dated Goal-Year Texts have goal years SE&nbsp;75 to 256 (237 to 55 BC).</p>
-{_figure(2, "Try a year", "fig-explorer", "Each bar is one candidate goal year, and a higher bar is a better fit. The figure cuts off bars that are more than 30 below the best year. In the lower chart, each dot is one interval of the fragment. A dot on the diagonal means that the tablet and the computation agree. For some fragments the second-best year also looks close. The score, which weighs each difference, separates them.")}
+{_figure(2, "Try a year", "fig-explorer", "Each bar is one candidate goal year, and a higher bar is a better fit. The figure cuts off bars that are more than 30 below the best year. In the lower chart, each dot is one interval of the fragment. A dot on the diagonal means that the tablet and the computation agree. For some fragments the second-best year also looks close. The program separates them with the score, which weighs each difference.")}
 
 <h2>Does the method work?</h2>
 <p>We tested it on the tablets that have a known goal year.</p>
 <ul>
 <li><b>Accuracy of the computation.</b> The computed intervals agree with the Babylonian values to about 1.0° to 1.5°. About 5 to 8 of each 100 values are outliers.</li>
-<li><b>Whole tablets.</b> Each dated tablet with a margin of 5 or more gets its known goal year: 23 of 23.</li>
-<li><b>Small pieces.</b> We cut two-month pieces from the dated tablets, to imitate fragments. With a margin of 5 or more, 17 of 17 pieces get the right year. With a margin of 3.5 to 5, 3 of 12 get a wrong year.</li>
+<li><b>Whole tablets.</b> For each dated tablet with a margin of 5 or more, the program found the known goal year: 23 of 23.</li>
+<li><b>Small pieces.</b> We cut two-month pieces from the dated tablets, to imitate fragments. With a margin of 5 or more, the program found the right year for 17 of 17 pieces. With a margin of 3.5 to 5, it found a wrong year for 3 of 12.</li>
 </ul>
 <p>So we claim a year only when the margin is 5 or more.</p>
-{_figure(3, "The margin shows when to trust a result", "fig-validation", "Each dot is one tablet, or one piece of a tablet, with a known goal year. Move the slider to change the smallest margin that counts as a claim. Faded dots are below that margin.")}
+{_figure(3, "We trust a result only when the margin is large", "fig-validation", "Each dot is one tablet, or one piece of a tablet, with a known goal year. Move the slider to change the smallest margin that counts as a claim. Faded dots are below that margin.")}
 <p><b>Agreement with published work.</b> Two published results gave us further tests.</p>
 <ul>
 <li>Gray and Steele (2009) found that early Goal-Year Texts list the Moon data under the month names of the goal year, and that later texts use the month names of the year of observation. Our program tries both conventions. Its choice agrees with their paper for all eleven tablets that we tested.</li>
@@ -402,11 +402,11 @@ def main() -> None:
 <h2>Results: five fragments dated from the Moon</h2>
 <p>"No." is the number of the text in the edition. "Intervals that fit" counts values within 3° of the computed value. The scribes also noted whether a month had 29 or 30 days. The score does not use these notes, so they are an independent check.</p>
 {_table(("Fragment", "Goal year", "Intervals that fit", "Margin", "Independent checks"), _LUNAR_SUMMARY)}
-<p>The results stay in first place when we change the error model (wider or narrower errors, more or fewer outliers). One exception: without the calibration of the computed values, BM 34631 drops to second place.</p>
-<p>The method also confirms a goal year that the editor marked as uncertain: SE 150 for BM 35587 (margin 13.9).</p>
+<p>We changed the error model (wider or narrower errors, more or fewer outliers), and the program still ranked each of the five years first. One exception: without the calibration of the computed values, the program ranked the year of BM 34631 second.</p>
+<p>With the same method, we confirmed a goal year that the editor marked as uncertain: SE 150 for BM 35587 (margin 13.9).</p>
 {_lunar(evidence)}
 <div class="copy"><h3>The planet lines of BM 34631</h3>
-<p>BM 34631 also has Saturn and Mars lines. A Goal-Year Text for SE 146 takes Saturn from SE 87, and Mars from SE 67 and SE 99.</p>
+<p>BM 34631 also has Saturn and Mars lines. For a Goal-Year Text for SE 146, a scribe copied Saturn observations from SE 87, and Mars observations from SE 67 and SE 99.</p>
 <ul>
 <li><b>Saturn, SE 87: agrees.</b> The text has Saturn's first appearance in Scorpius on month VIII day 10, and a station above the star α Scorpii near month XII day 8. The computed Saturn is in Scorpius on the first date, and close to α Scorpii on the second.</li>
 <li><b>Mars, SE 67: agrees.</b> The text has a station behind the star γ Virginis, and Mars' rising at sunset near month XI day 18. The computed Mars stops east of γ Virginis in month X, and is opposite the Sun near month XI day 21.</li>
@@ -419,7 +419,7 @@ def main() -> None:
 <p>Each photo shows all sides of one tablet. Select a photo to enlarge it. The compared lines are Hunger's English translation, and square brackets mark broken clay.</p>
 {"".join(_copy(f) for f in _FRAGMENTS)}
 <div class="copy"><p>Two checks support these matches. Between two dated tablets, all 4 chains of four or more identical Moon lines join tablets with the same goal year. For BM 34675, the five Mars observations fit the computed sky in only 5 of 701 years, and one of them is the expected year, SE 121.</p>
-<p>The lunar method confirms one of the six (BM 46103, margin 5.7). It does not confirm BM 34906: four of its intervals fit only if the restored day numbers are one day later.</p></div>
+<p>With the lunar method, we confirmed one of the six (BM 46103, margin 5.7). We could not confirm BM 34906: four of its intervals fit only if the restored day numbers are one day later.</p></div>
 
 <h2>Is this new?</h2>
 <p>We searched the literature and three catalogues: the online edition (ORACC), the Electronic Babylonian Library (eBL) and the Cuneiform Digital Library Initiative (CDLI). None gives a year for any of the eleven fragments. The eBL describes the British Museum fragments as "not datable".</p>
@@ -430,7 +430,7 @@ def main() -> None:
 <li>We used the English translations of the online edition, not the tablets.</li>
 <li>The search can have missed printed work.</li>
 <li>The range SE&nbsp;50 to 260 is an assumption. Without it, BM 35223 and BM 34132 have close competitors centuries earlier.</li>
-<li>The tests give 40 right answers of 40 at a margin of 5 or more. That number is too small to exclude an error rate of a few percent.</li>
+<li>In the tests, the program found the right year in 40 of 40 cases with a margin of 5 or more. That number is too small to exclude an error rate of a few percent.</li>
 <li>Each goal year from a copy depends on the goal year of the dated tablet. Three of the six copies differ from the dated tablet in one or two details.</li>
 </ul>
 

@@ -310,7 +310,7 @@ function validation(root) {
     svg("text", { x: 22, y: 290, fill: INK }, pic, "right goal year");
     svg("circle", { cx: 132, cy: 286, r: 4, fill: RUST }, pic);
     svg("text", { x: 142, y: 290, fill: INK }, pic, "wrong goal year");
-    readout.textContent = `With a margin of ${out.textContent} or more, the method gives the right year for ${parts.join(" and ")}.`;
+    readout.textContent = `With a margin of ${out.textContent} or more, the program finds the right year for ${parts.join(" and ")}.`;
   }
 
   slider.addEventListener("input", draw);
