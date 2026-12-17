@@ -57,3 +57,10 @@ def test_dated_tablet_gets_its_year() -> None:
     assert section is not None
     scores = {y: s for y, s in ls.anchored_scores(section, ls.tables()).items() if 50 <= y <= 260}
     assert max(scores, key=scores.get) == 194
+
+
+def test_open_minutes_keep_the_readable_tens() -> None:
+    (section,) = ls.read_months("Month VIII , the 1st , sunset to moonset : 13° 10+ [ x ' ] ; measured . The 13th , moonset to sunrise : 5° [ ... ]")
+    first, second = section[0].items
+    assert (first.low, first.high) == (13 + 10 / 60, 13 + 19 / 60)
+    assert (second.low, second.high) == (5.0, 5 + 5 / 6)

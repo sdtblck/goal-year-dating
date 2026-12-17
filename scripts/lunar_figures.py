@@ -39,7 +39,8 @@ def _validation() -> dict:
         m = re.search(r"margin\s+([\d.]+) .*\] (OK|WRONG)", line)
         if m:
             tablets.append([float(m.group(1)), int(m.group(2) == "OK")])
-    return {"pieces": pieces, "tablets": tablets}
+    crossfit = [[float(f[1]), int(f[2] == "True")] for f in (line.split() for line in Path("data/lunar_crossfit.txt").read_text().splitlines())]
+    return {"pieces": pieces, "tablets": tablets, "crossfit": crossfit}
 
 
 def main() -> None:

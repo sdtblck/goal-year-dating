@@ -64,10 +64,7 @@ class Month(NamedTuple):
 def _splines() -> dict[str, CubicSpline]:
     e = sky._ephemeris()
     jd = e.jd.to_numpy()
-    return {
-        c: CubicSpline(jd, np.unwrap(np.radians(e[c].to_numpy())) if "lon" in c else np.radians(e[c].to_numpy()))
-        for c in ("sun_lon_date", "sun_lat_date", "moon_lon_date", "moon_lat_date")
-    }
+    return {c: CubicSpline(jd, np.unwrap(np.radians(e[c].to_numpy())) if "lon" in c else np.radians(e[c].to_numpy())) for c in ("sun_lon_date", "sun_lat_date", "moon_lon_date", "moon_lat_date")}
 
 
 def _hour_angle_gap(body: str, ut: np.ndarray, rising: bool, sp: dict[str, CubicSpline]) -> np.ndarray:
@@ -157,7 +154,9 @@ _STRIP = str.maketrans("", "", "[]⸢⸣<>?!()‘")
 
 def read_months(text: str) -> list[list[Month]]:
     """Read the lunar intervals of a translation, as sections (split at "Year") of months."""
-    text = re.sub(r"(\d+\s*°)\s*(?:\d+\s*\+\s*)?\[", r"\1~ [", text.replace("{I}", "i"))
+    # "13° 10+ [ x' ]": the tens of the minutes are readable and the units are lost.
+    text = re.sub(r"(\d+\s*°)\s*(\d+)\s*\+\s*\[\s*x\s*['’]?", r"\1 \2+x' [", text.replace("{I}", "i"))
+    text = re.sub(r"(\d+\s*°)\s*\[", r"\1~ [", text)
     text = re.sub(r"\s+", " ", text.translate(_STRIP))
     text = re.sub(r"\bM ?o ?n ?t ?h\b", "Month", text)  # a break inside the word
     skip_days_until = 0  # "the 30th of the preceding month" is not a day of this month
@@ -204,7 +203,7 @@ def read_months(text: str) -> list[list[Month]]:
                 high = low + 5 / 6
             elif v["min"]:
                 low += int(v["min"]) / 60.0
-                high = low + (0.5 if v["min_open"] else 0.0)
+                high = low + (9 / 60 if v["min_open"] else 0.0)
             else:
                 high = low
             months[-1].items.append(Item(kind, 1 if kind == "sunset to moonset" else day, night, low, high))

@@ -557,8 +557,8 @@
     "source": "SE 237 XII",
     "day": 15,
     "kind": "sunset to moonrise",
-    "low": 3.0,
-    "high": 3.8333333333333335,
+    "low": 3.1666666666666665,
+    "high": 3.3166666666666664,
     "computed": 3.5
    }
   ]
@@ -608,8 +608,8 @@
     "source": "SE 148 VIII",
     "day": 1,
     "kind": "sunset to moonset",
-    "low": 13.0,
-    "high": 13.833333333333334,
+    "low": 13.166666666666666,
+    "high": 13.316666666666666,
     "computed": 12.6
    },
    {

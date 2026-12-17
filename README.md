@@ -10,15 +10,15 @@ A Goal-Year Text is a clay tablet that collects old observations of the Moon and
 
 Years are in the Seleucid Era (SE). SE 1 began in spring 311 BC, and each SE year covers parts of two of our years. The report with the evidence is `report/index.html`.
 
-Five fragments dated from their lunar intervals (the "Lunar Six"):
+Five fragments with a year from their lunar intervals (the "Lunar Six"). "Strength" is our judgement after the tests in the report:
 
-| Fragment | Goal year | Margin |
-|---|---|---|
-| BM 35223 (No. 140) | SE 158 (154/153 BC) | 11.3 |
-| BM 45609 (No. 163) | SE 255 (57/56 BC) | 8.7 |
-| BM 34132 (No. 115) | SE 97 (215/214 BC) | 5.7 |
-| BM 34631 (No. 130) | SE 146 (166/165 BC) | 5.3 |
-| BM 45815 (No. 164) | SE 166 (146/145 BC) | 5.1 |
+| Fragment | Goal year | Margin | Strength |
+|---|---|---|---|
+| BM 35223 (No. 140) | SE 158 (154/153 BC) | 11.3 | strong |
+| BM 45609 (No. 163) | SE 255 (57/56 BC) | 8.7 | strong |
+| BM 34132 (No. 115) | SE 97 (215/214 BC) | 5.7 | probable |
+| BM 34631 (No. 130) | SE 146 (166/165 BC) | 5.3 | probable |
+| BM 45815 (No. 164) | SE 166 (146/145 BC) | 5.2 | probable |
 
 Six fragments that repeat a passage of a dated tablet:
 
@@ -38,6 +38,7 @@ Six fragments that repeat a passage of a dated tablet:
 | `scripts/lunar_six.py` | The lunar method: parser for the interval lines, computed intervals, score for each goal year |
 | `scripts/lunar_rank.py`, `lunar_show.py` | Score each text for each goal year, and rank the years |
 | `scripts/lunar_eval.py`, `lunar_subsample.py`, `lunar_sensitivity.py`, `lunar_residuals.py` | Tests on tablets with a known goal year |
+| `scripts/lunar_crossfit.py`, `lunar_uncalibrated.py`, `lunar_redteam.py` | Stricter tests, added after a red-team review: calibration from other tablets, no calibration, and a test with the true year removed |
 | `scripts/lunar_rank_direct.py`, `lunar_rank_chains.py` | The same method on the Lunar Six tablets of ADART V |
 | `scripts/duplicates.py`, `show_duplicates.py`, `compare_pair.py` | Search for fragments that repeat a passage of another text |
 | `scripts/date_goal_year.py` | Test of planet observations against computed positions |

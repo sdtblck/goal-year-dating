@@ -262,13 +262,15 @@ function explorer(root) {
 
 function validation(root) {
   const W = 720, L = 150, R = 700, CAP = 15, BIN = 0.5;
-  const rows = [["tablets", "Whole dated tablets"], ["pieces", "Two-month pieces"]];
+  const rows = [["tablets", "Whole dated tablets"], ["pieces", "Two-month pieces"], ["crossfit", "Pieces, stricter test"]];
+  const names = { tablets: "whole tablets", pieces: "pieces", crossfit: "pieces in the stricter test" };
+  const last = 120 + (rows.length - 1) * 135;
   const control = html("label", { class: "slider" }, root);
   html("span", {}, control, "Claim a year when the margin is at least ");
   const out = html("b", {}, control, "5");
   const slider = html("input", { type: "range", min: 0, max: 10, step: 0.5, value: 5, "aria-label": "Smallest margin for a claim" }, control);
   const readout = html("p", { class: "readout", "aria-live": "polite" }, root);
-  const pic = svg("svg", { viewBox: `0 0 ${W} 300`, role: "img", "aria-label": "Right and wrong goal years of dated tablets, by margin" }, root);
+  const pic = svg("svg", { viewBox: `0 0 ${W} ${120 + 2 * 135 + 60}`, role: "img", "aria-label": "Right and wrong goal years of dated tablets, by margin" }, root);
   const x = (m) => L + Math.min(m, CAP + BIN) / (CAP + 2 * BIN) * (R - L);
 
   function draw() {
@@ -299,18 +301,18 @@ function validation(root) {
       const kept = items.filter(([m]) => m >= limit);
       const good = kept.filter(([, right]) => right).length;
       svg("text", { x: 8, y: base - 22, fill: MUTED }, pic, `${good} of ${kept.length} right`);
-      parts.push(`${good} of ${kept.length} ${key === "tablets" ? "whole tablets" : "pieces"}`);
+      parts.push(`${good} of ${kept.length} ${names[key]}`);
     });
-    const base = 120 + 135;
+    const base = last;
     for (let m = 0; m <= CAP; m += 5) svg("text", { x: x(m), y: base + 18, "text-anchor": "middle", fill: MUTED }, pic, m === CAP ? "15 or more" : String(m));
     svg("text", { x: (L + R) / 2, y: base + 38, "text-anchor": "middle", fill: INK }, pic, "margin (best score minus second-best score)");
     svg("line", { x1: x(limit), y1: 12, x2: x(limit), y2: base, stroke: INK, "stroke-width": 1.2 }, pic);
     svg("text", { x: x(limit) + 6, y: 22, fill: INK }, pic, "claims start here");
-    svg("circle", { cx: 12, cy: 286, r: 4, fill: TEAL }, pic);
-    svg("text", { x: 22, y: 290, fill: INK }, pic, "right goal year");
-    svg("circle", { cx: 132, cy: 286, r: 4, fill: RUST }, pic);
-    svg("text", { x: 142, y: 290, fill: INK }, pic, "wrong goal year");
-    readout.textContent = `With a margin of ${out.textContent} or more, the program finds the right year for ${parts.join(" and ")}.`;
+    svg("circle", { cx: 12, cy: last + 52, r: 4, fill: TEAL }, pic);
+    svg("text", { x: 22, y: last + 56, fill: INK }, pic, "right goal year");
+    svg("circle", { cx: 132, cy: last + 52, r: 4, fill: RUST }, pic);
+    svg("text", { x: 142, y: last + 56, fill: INK }, pic, "wrong goal year");
+    readout.textContent = `With a margin of ${out.textContent} or more, the program finds the right year for ${parts.join(", ")}.`;
   }
 
   slider.addEventListener("input", draw);
