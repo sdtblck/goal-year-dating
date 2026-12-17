@@ -350,7 +350,7 @@ def main() -> None:
 <title>Dating Babylonian sky records from the Moon</title><style>{Path("page.css").read_text()}</style></head><body><main>
 <h1>Dating Babylonian sky records from the Moon</h1>
 <p class="dek">We dated seven undated fragments of Babylonian Goal-Year Texts: two from their Moon measurements and five from copies. We propose a probable year for four more.</p>
-<p class="meta">17 December 2026 · draft</p>
+<p class="meta">17 December 2026</p>
 <p class="preface">An AI system (Claude) did this analysis and wrote this report, with direction from a person (<a href="transcript.html">transcript</a>). A second AI system (Codex) then searched for faults, and we changed the report after its review. Nobody examined the tablets. No specialist has reviewed the results. Corrections are welcome.</p>
 
 <h2>Summary</h2>

@@ -4,7 +4,7 @@ This repository finds the goal year of undated fragments of Babylonian Goal-Year
 
 A Goal-Year Text is a clay tablet that collects old observations of the Moon and the planets to predict one coming year, the goal year. The standard edition (Hunger and Sachs, ADART VI, 2006) has 180 such texts. For 84 of them the goal year is lost.
 
-**Status: draft.** An AI system (Claude) did the analysis, with direction from a person. Nobody examined the tablets. No specialist has reviewed the results.
+An AI system (Claude) did the analysis, with direction from a person. Nobody examined the tablets. No specialist has reviewed the results.
 
 ## Results
 
