@@ -43,7 +43,8 @@ Six fragments that repeat a passage of a dated tablet:
 | `scripts/date_goal_year.py` | Test of planet observations against computed positions |
 | `scripts/planet_visibility.py` | Morning and evening visibility of a planet for each day of a Babylonian year |
 | `scripts/fetch_goal_year.py` | Download of the texts from ORACC |
-| `scripts/lunar_evidence.py`, `lunar_figures.py`, `report/` | Data, figures and text of the report |
+| `scripts/lunar_evidence.py`, `lunar_figures.py` | Data for the tables and the interactive figures of the report |
+| `report/build_report.py`, `page.js`, `page.css` | Text, figures and style of the report; the build writes one file, `report/index.html` |
 | `data/` | The texts (from ORACC, CC0) and the result files |
 | `images/small/` | Small copies of the tablet photos in the report |
 
@@ -71,7 +72,7 @@ uv run python scripts/lunar_rank.py data/goal_year_texts.jsonl data/lunar_rank.j
 uv run python scripts/lunar_show.py data/lunar_rank.jsonl   # ranked goal years of each text
 uv run python scripts/lunar_detail.py X600165 255      # each interval of one text for one goal year
 uv run python scripts/lunar_evidence.py                # data for the tables of the report
-uv run python scripts/lunar_figures.py                 # data for the figures of the report
+uv run python scripts/lunar_figures.py                 # data for the figures of the report (about 5 minutes)
 (cd report && uv run python build_report.py)           # writes report/index.html
 ```
 

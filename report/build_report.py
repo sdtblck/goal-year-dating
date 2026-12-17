@@ -5,8 +5,6 @@ import json
 from html import escape
 from pathlib import Path
 
-import figures
-
 _IMG = Path("../images/small")
 _REPO = "https://github.com/sdtblck/goal-year-dating"
 
@@ -269,59 +267,48 @@ _HUBER = [
     ("BM 34810", "291 BCE?", "Not in the first five"),
 ]
 
-_CSS = """
-body { font: 17px/1.6 Georgia, 'Times New Roman', serif; color: #1a1a1a; background: #fff; max-width: 760px; margin: 32px auto; padding: 0 16px; }
-h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
-h2 { font-size: 22px; margin: 36px 0 8px; }
-h3 { font-size: 17px; margin: 22px 0 6px; }
-p, li { margin: 0 0 10px; }
-ul, ol { padding-left: 22px; margin: 0 0 10px; }
-.dek { font-size: 19px; color: #444; margin: 0 0 6px; }
-.meta, .notice { color: #555; font-size: 14px; }
-.notice { border-left: 3px solid #bbb; padding-left: 10px; margin: 12px 0 20px; }
-table { border-collapse: collapse; width: 100%; font: 13px/1.4 -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; margin: 8px 0 12px; }
-th, td { border-bottom: 1px solid #ddd; padding: 5px 8px; text-align: left; vertical-align: top; }
-th { border-bottom: 2px solid #999; }
-figure { margin: 18px 0; }
-figure img { max-width: 100%; max-height: 420px; background: #000; display: block; margin: 0 auto; }
-figcaption { font: 13px/1.45 -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; color: #444; margin-top: 6px; }
-figcaption b { color: #1a1a1a; }
-.photos { display: flex; gap: 10px; align-items: flex-start; }
-.photos figure { flex: 1; margin: 8px 0; }
-details { border-top: 1px solid #ddd; padding: 8px 0; }
-details:last-of-type { border-bottom: 1px solid #ddd; }
-summary { cursor: pointer; font-weight: bold; }
-.note { font-size: 15px; }
-@media (max-width: 600px) { .photos { flex-direction: column; } body { font-size: 16px; } }
-"""
+_GALLERY = [
+    ("X600165", "ebl_BM.45609.jpg", "BM 45609", 255),
+    ("X600142", "ebl_BM.35223.jpg", "BM 35223", 158),
+    ("X600117", "ebl_BM.34132.jpg", "BM 34132", 97),
+    ("X600132", "ebl_BM.34631.jpg", "BM 34631", 146),
+    ("X600166", "ebl_BM.45815.jpg", "BM 45815", 166),
+]
 
 
-def _img(name: str) -> str:
-    data = base64.b64encode((_IMG / name).read_bytes()).decode()
-    return f"data:image/jpeg;base64,{data}"
-
-
-def _figure(svg: str, number: int, title: str, text: str) -> str:
-    return f"<figure>{svg}<figcaption><b>Figure {number}. {escape(title)}</b> {escape(text)}</figcaption></figure>"
+def _bce(se: int) -> str:
+    return f"{312 - se}/{311 - se} BCE"
 
 
 def _table(head: tuple[str, ...], rows: list[tuple[str, ...]]) -> str:
     cells = "".join(f"<th>{escape(h)}</th>" for h in head)
-    body = "".join(
-        "<tr>" + "".join(f"<td>{escape(c)}</td>" for c in row) + "</tr>" for row in rows
-    )
+    body = "".join("<tr>" + "".join(f"<td>{escape(c)}</td>" for c in row) + "</tr>" for row in rows)
     return f"<table><tr>{cells}</tr>{body}</table>"
 
 
-def _fragment(f: dict) -> str:
-    photos = "".join(
-        f'<figure><img src="{_img(name)}" alt="{escape(caption)}"><figcaption>{escape(caption)}</figcaption></figure>'
-        for name, caption in f["photos"]
+def _photo(name: str, caption: str) -> str:
+    return f'<div><img data-img="{name}" alt="{escape(caption)}" loading="lazy"><div>{escape(caption)}</div></div>'
+
+
+def _figure(number: int, title: str, element_id: str, explain: str) -> str:
+    return f'<figure><figcaption><span>Figure {number}</span>{escape(title)}</figcaption><div id="{element_id}"></div><p class="explain">{escape(explain)}</p></figure>'
+
+
+def _gallery() -> str:
+    cards = "".join(
+        f'<div class="card" data-fragment="{tablet}" role="button" tabindex="0"><img data-img="{photo}" alt="The fragment {museum}, all sides">'
+        f"<div><b>{museum}</b>goal year SE {goal}<br><span>{_bce(goal)}</span></div></div>"
+        for tablet, photo, museum, goal in _GALLERY
     )
+    return f'<div class="gallery">{cards}</div>'
+
+
+def _copy(f: dict) -> str:
+    kind = "pair" if len(f["photos"]) == 2 else "single"
+    photos = "".join(_photo(name, caption) for name, caption in f["photos"])
     return (
-        f'<details><summary>{escape(f["title"])}</summary><div class="photos">{photos}</div>'
-        + _table(("Fragment", f["other"]), f["rows"])
-        + f'<p class="note">{escape(f["note"])}</p></details>'
+        f'<div class="copy"><h3>{escape(f["title"])}</h3><div class="{kind}">{photos}</div><p class="note">{escape(f["note"])}</p>'
+        f"<details><summary>Compare the lines</summary>{_table(('Fragment', f['other']), f['rows'])}</details></div>"
     )
 
 
@@ -335,57 +322,39 @@ def _degrees(low: float, high: float) -> str:
 
 def _lunar(evidence: dict) -> str:
     parts = []
-    for tablet, title, photo, note in _LUNAR:
-        rows = [
-            (
-                f"{r['month']}, day {r['day']}",
-                r["kind"],
-                _degrees(r["low"], r["high"]),
-                f"{r['computed']:.1f}°",
-                f"{r['low'] - r['computed']:+.1f}°",
-            )
-            for r in evidence[tablet]["rows"]
-        ]
+    for tablet, title, _, note in _LUNAR:
+        rows = [(f"{r['month']}, day {r['day']}", r["kind"], _degrees(r["low"], r["high"]), f"{r['computed']:.1f}°", f"{r['low'] - r['computed']:+.1f}°") for r in evidence[tablet]["rows"]]
         source = evidence[tablet]["rows"][0]["source"].rsplit(" ", 1)[0]
         parts.append(
-            f'<details><summary>{escape(title)}</summary><figure><img src="{_img(photo)}" alt="{escape(title)}">'
-            f"<figcaption>{escape(title.split(':')[0])}. Photo: © The Trustees of the British Museum.</figcaption></figure>"
-            f'<p class="note">{escape(note)} The scribes observed these intervals in {escape(source)}.</p>'
-            + _table(
-                (
-                    "Month and day in the text",
-                    "Interval",
-                    "Tablet",
-                    "Computed",
-                    "Difference",
-                ),
-                rows,
-            )
-            + "</details>"
+            f'<div class="copy"><h3>{escape(title)}</h3><p class="note">{escape(note)} The scribes observed these intervals in {escape(source)}.</p>'
+            f"<details><summary>All intervals of this fragment</summary>" + _table(("Month and day in the text", "Interval", "Tablet", "Computed", "Difference"), rows) + "</details></div>"
         )
     return "".join(parts)
 
 
+def _images() -> dict[str, str]:
+    return {p.name: "data:image/jpeg;base64," + base64.b64encode(p.read_bytes()).decode() for p in sorted(_IMG.glob("*.jpg"))}
+
+
 def main() -> None:
     evidence = json.loads(Path("../data/lunar_evidence.json").read_text())
-    fig = json.loads(Path("../data/lunar_figures.json").read_text())
-    order = [tablet for tablet, *_ in _LUNAR]
+    data = Path("../data/lunar_figures.json").read_text()
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dating Babylonian sky records from the Moon</title><style>{_CSS}</style></head><body>
+<title>Dating Babylonian sky records from the Moon</title><style>{Path("page.css").read_text()}</style></head><body><main>
 <h1>Dating Babylonian sky records from the Moon</h1>
 <p class="dek">Eleven undated fragments of Babylonian Goal-Year Texts get a year. Five get it from their Moon measurements.</p>
 <p class="meta">17 December 2026 · draft</p>
-<p class="notice">An AI system (Claude) did this analysis and wrote this report, with direction from a person. Nobody examined the tablets. No specialist has reviewed the results. Corrections are welcome.</p>
+<p class="preface">An AI system (Claude) did this analysis and wrote this report, with direction from a person. Nobody examined the tablets. No specialist has reviewed the results. Corrections are welcome.</p>
 
 <h2>Summary</h2>
-<p>We found the year of eleven Babylonian tablet fragments that the catalogues list as undated.</p>
+<p class="lead">We found the year of eleven Babylonian tablet fragments that the catalogues list as undated.</p>
 <ul>
 <li><b>Five fragments from the Moon.</b> Each fragment records time intervals between the Moon and the Sun on the horizon. We computed these intervals for each day of seven centuries. For each fragment, one year fits much better than every other year.</li>
 <li><b>Six fragments from copies.</b> Each fragment repeats a passage of a tablet that has a year.</li>
 </ul>
 <p>The lunar method is not new. Huber and Steele published a method of this kind in 2007 for other tablets. Steele wrote then that he hoped someone would apply it to the undated Goal-Year Texts. We found no publication that did so.</p>
-<figure><img src="{_img("ebl_BM.45609.jpg")}" alt="The fragment BM 45609, all sides">
-<figcaption><b>The fragment BM 45609.</b> The catalogues give it no year. Its 35 readable Moon intervals fit the year 57 BCE. Photo: © The Trustees of the British Museum.</figcaption></figure>
+{_gallery()}
+<p class="gallery-note">The five fragments that we dated from the Moon. Select a photo to enlarge it. Select a name to see the evidence. Photos: © The Trustees of the British Museum.</p>
 
 <h2>Background</h2>
 <p>Scholars in Babylon recorded the sky night by night for about 700 years. They wrote on clay tablets in cuneiform script. Most of the tablets are now in the British Museum (museum numbers that start with BM), and most are broken.</p>
@@ -395,8 +364,8 @@ def main() -> None:
 <p>Years in this report are in the Seleucid Era (SE), the count that the scribes used. SE 1 began in 311 BCE.</p>
 
 <h2>What the scribes measured</h2>
-<p>Six times each month, the scribes measured how long the Moon and the Sun were apart on the horizon. One line reads: "The 14th, moonset to sunrise: 6° 40'". The unit is the time degree: 1° is 4 minutes. Scholars call these intervals the Lunar Six.</p>
-{_figure(figures.lunar_six(), 1, "The Lunar Six.", "The scribes measured one interval at the new crescent, four around full moon, and one at the last crescent.")}
+<p>Six times each month, the scribes measured how long the Moon and the Sun were apart on the horizon. The unit is the time degree: 1° is 4 minutes. Scholars call these intervals the Lunar Six.</p>
+{_figure(1, "The six intervals of the Moon", "fig-six", "Select an interval. The drawing shows the Sun and the Moon at the start of the interval. Both move from east to west. The thick line is the part of the path that the scribe timed.")}
 <p>These intervals change from month to month in a pattern that does not repeat exactly. So a list of intervals works like a fingerprint of its year. Most undated fragments hold such lines.</p>
 
 <h2>The method</h2>
@@ -405,9 +374,8 @@ def main() -> None:
 <li><b>Compare.</b> For each candidate goal year, the program compares the intervals on the fragment with the computed intervals. The Moon data for a goal-year month come from 223 months earlier, which is about 18 years.</li>
 <li><b>Score.</b> Each year gets a score. A close fit gives a high score. The program allows for scribal errors: a few bad values do not ruin a year.</li>
 </ol>
-{_figure(figures.fit_example(fig["example"], "BM 45609"), 2, "What a fit looks like.", "Each dot is one interval of BM 45609. A dot on the diagonal means that the tablet and the computation agree. The grey band is 1.5° wide on each side. In the best year, 20 of 35 dots are in the band. The second-best year is also close, and the score separates them. A wrong year looks like the third panel.")}
 <p>The <b>margin</b> is the score of the best year minus the score of the second-best year. A large margin means that one year is alone at the top. We searched the goal years SE 50 to 260. The dated Goal-Year Texts have goal years SE 75 to 256.</p>
-{_figure(figures.score_curves(fig["curves"], order), 3, "One year is ahead of the others.", "Each row is one fragment, and each bar is one candidate goal year. A higher bar is a better fit. The figure cuts off bars that are more than 30 below the best year. BM 45609 has a thirteenth month, so few years are possible for it.")}
+{_figure(2, "Try a year", "fig-explorer", "Each bar is one candidate goal year, and a higher bar is a better fit. The figure cuts off bars that are more than 30 below the best year. In the lower chart, each dot is one interval of the fragment. A dot on the diagonal means that the tablet and the computation agree. For some fragments the second-best year also looks close. The score, which weighs each difference, separates them.")}
 
 <h2>Does the method work?</h2>
 <p>We tested it on the tablets that have a known goal year.</p>
@@ -417,7 +385,7 @@ def main() -> None:
 <li><b>Small pieces.</b> We cut two-month pieces from the dated tablets, to imitate fragments. With a margin of 5 or more, 17 of 17 pieces get the right year. With a margin of 3.5 to 5, 3 of 12 get a wrong year.</li>
 </ul>
 <p>So we claim a year only when the margin is 5 or more.</p>
-{_figure(figures.validation(fig["validation"]), 4, "The margin shows when to trust a result.", "Each bar counts tablets with a known goal year. Blue is the number that the method dated correctly. With a margin of 5 or more, all 40 cases are correct.")}
+{_figure(3, "The margin shows when to trust a result", "fig-validation", "Each dot is one tablet, or one piece of a tablet, with a known goal year. Move the slider to change the smallest margin that counts as a claim. Faded dots are below that margin.")}
 <p><b>Agreement with published work.</b> Two published results gave us further tests.</p>
 <ul>
 <li>Gray and Steele (2009) found that early Goal-Year Texts list the Moon data under the month names of the goal year, and that later texts use the month names of the year of observation. Our program tries both conventions. Its choice agrees with their paper for all eleven tablets that we tested.</li>
@@ -430,24 +398,22 @@ def main() -> None:
 {_table(("Fragment", "Goal year", "Intervals that fit", "Margin", "Independent checks"), _LUNAR_SUMMARY)}
 <p>The results stay in first place when we change the error model (wider or narrower errors, more or fewer outliers). One exception: without the calibration of the computed values, BM 34631 drops to second place.</p>
 <p>The method also confirms the editor's uncertain "SE 150?" for BM 35587 (margin 13.9).</p>
-<h3>Evidence for each fragment</h3>
-<p>Open a fragment to see its photo and each interval next to the computed value.</p>
 {_lunar(evidence)}
-<h3>The planet lines of BM 34631</h3>
+<div class="copy"><h3>The planet lines of BM 34631</h3>
 <p>BM 34631 also has Saturn and Mars lines. A Goal-Year Text for SE 146 takes Saturn from SE 87, and Mars from SE 67 and SE 99.</p>
 <ul>
 <li><b>Saturn, SE 87: agrees.</b> The text has Saturn's first appearance in Scorpius on month VIII day 10, and a station above the star α Scorpii near month XII day 8. The computed Saturn is in Scorpius on the first date, and close to α Scorpii on the second.</li>
 <li><b>Mars, SE 67: agrees.</b> The text has a station behind the star γ Virginis, and Mars' rising at sunset near month XI day 18. The computed Mars stops east of γ Virginis in month X, and is opposite the Sun near month XI day 21.</li>
 <li><b>Mars, SE 99: one conflict.</b> The text has Mars below the star α Geminorum on month III day 16. The computed Mars is there one month later. We have no explanation.</li>
-</ul>
+</ul></div>
 
 <h2>Six more fragments, dated from copies</h2>
 <p>Scribes made several copies of each Goal-Year Text. A program compared the observations in all 180 texts and searched for chains of identical observations. We then read each candidate line by line. Six fragments passed, and twelve candidates failed.</p>
 {_table(("Fragment", "Repeats a passage of", "Goal year", "Passage", "Agreement"), _SUMMARY_ROWS)}
-<p>Open a fragment to see its lines next to the lines of the dated tablet. The text is Hunger's English translation. Square brackets mark broken clay.</p>
-{"".join(_fragment(f) for f in _FRAGMENTS)}
-<p style="margin-top:12px">Two checks support these matches. Between two dated tablets, all 4 chains of four or more identical Moon lines join tablets with the same goal year. For BM 34675, the five Mars observations fit the computed sky in only 5 of 701 years, and one of them is the expected year, SE 121.</p>
-<p>The lunar method confirms one of the six (BM 46103, margin 5.7). It does not confirm BM 34906: four of its intervals fit only if the restored day numbers are one day later.</p>
+<p>Each photo shows all sides of one tablet. Select a photo to enlarge it. The compared lines are Hunger's English translation, and square brackets mark broken clay.</p>
+{"".join(_copy(f) for f in _FRAGMENTS)}
+<div class="copy"><p>Two checks support these matches. Between two dated tablets, all 4 chains of four or more identical Moon lines join tablets with the same goal year. For BM 34675, the five Mars observations fit the computed sky in only 5 of 701 years, and one of them is the expected year, SE 121.</p>
+<p>The lunar method confirms one of the six (BM 46103, margin 5.7). It does not confirm BM 34906: four of its intervals fit only if the restored day numbers are one day later.</p></div>
 
 <h2>Is this new?</h2>
 <p>We searched the literature and three catalogues: the online edition (ORACC), the Electronic Babylonian Library (eBL) and the Cuneiform Digital Library Initiative (CDLI). None gives a year for any of the eleven fragments. The eBL describes the British Museum fragments as "not datable".</p>
@@ -466,7 +432,7 @@ def main() -> None:
 <p>The code and the result files are at <a href="{_REPO}">{_REPO.removeprefix("https://")}</a> (private repository).</p>
 
 <h2>Sources</h2>
-<ul>
+<ul class="sources">
 <li>Texts: Astronomical Diaries Digital on ORACC (CC0), after H. Hunger and A. Sachs, <i>Astronomical Diaries and Related Texts from Babylonia</i>, vols. V (2001) and VI (2006).</li>
 <li>Positions of the Sun, Moon and planets, and the calendar: L. Carrit Delgado Pinheiro and others, "Automated, auditable dating of the Babylonian Astronomical Diaries with language models and astronomical tools", arXiv:2610.34297 (2026).</li>
 <li>Earlier method: P. J. Huber and J. M. Steele, "Babylonian Lunar Six Tablets", SCIAMVS 8 (2007), 3–36.</li>
@@ -474,7 +440,12 @@ def main() -> None:
 <li>Month names: J. M. K. Gray and J. M. Steele, "Studies on Babylonian goal-year astronomy II", Archive for History of Exact Sciences 63 (2009), 611–633.</li>
 <li>The 223-month rule: L. Brack-Bernsen, "Ancient and Modern Utilization of the Lunar Data Recorded on the Babylonian Goal-Year Tablets", SEAC conference, Warsaw 1999, 13–39.</li>
 <li>Photos of British Museum tablets: © The Trustees of the British Museum, CC BY-NC-SA 4.0, from the Electronic Babylonian Library. Photo of CBS 717: Penn Museum, from the Cuneiform Digital Library Initiative.</li>
+<li>Page design after A. Vidyarthi, "BM 32270 and the Babylonian diary of 367 BCE" (2026).</li>
 </ul>
+</main>
+<script>const DATA = {data};
+const IMG = {json.dumps(_images())};</script>
+<script>{Path("page.js").read_text()}</script>
 </body></html>"""
     Path("index.html").write_text(html)
 

@@ -4,7 +4,6 @@ version = "0.1.0"
 description = "Find the goal year of undated Babylonian Goal-Year Text fragments"
 requires-python = ">=3.12"
 dependencies = [
-    "matplotlib>=3.8",
     "numpy>=1.24",
     "pandas>=2.0",
     "pillow>=10",

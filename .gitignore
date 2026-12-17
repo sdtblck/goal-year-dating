@@ -11,3 +11,5 @@ images/*.jpg
 data/lunar_tables.npz
 data/diary_texts.jsonl
 data/adart5_fetch.log
+.tools/
+literature/
