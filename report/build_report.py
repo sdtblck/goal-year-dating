@@ -403,7 +403,7 @@ def main() -> None:
 <p>"No." is the number of the text in the edition. "Intervals that fit" counts values within 3° of the computed value. The scribes also noted whether a month had 29 or 30 days. The score does not use these notes, so they are an independent check.</p>
 {_table(("Fragment", "Goal year", "Intervals that fit", "Margin", "Independent checks"), _LUNAR_SUMMARY)}
 <p>The results stay in first place when we change the error model (wider or narrower errors, more or fewer outliers). One exception: without the calibration of the computed values, BM 34631 drops to second place.</p>
-<p>The method also confirms the editor's uncertain "SE 150?" for BM 35587 (margin 13.9).</p>
+<p>The method also confirms a goal year that the editor marked as uncertain: SE 150 for BM 35587 (margin 13.9).</p>
 {_lunar(evidence)}
 <div class="copy"><h3>The planet lines of BM 34631</h3>
 <p>BM 34631 also has Saturn and Mars lines. A Goal-Year Text for SE 146 takes Saturn from SE 87, and Mars from SE 67 and SE 99.</p>
