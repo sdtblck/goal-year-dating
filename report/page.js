@@ -20,9 +20,8 @@ function html(tag, attrs, parent, text) {
   return e;
 }
 
-function bce(se) {
-  const y = 312 - se;
-  return y > 1 ? `${y}/${y - 1} BCE` : `SE ${se}`;
+function bc(se) {
+  return `${312 - se}/${311 - se} BC`;
 }
 
 // ---------- photos ----------
@@ -139,7 +138,7 @@ function explorer(root) {
 
   const tabs = html("div", { class: "choices", role: "group", "aria-label": "Fragment" }, root);
   const readout = html("p", { class: "readout", "aria-live": "polite" }, root);
-  const bars = svg("svg", { viewBox: `0 0 ${W} ${H + 34}`, role: "img", "aria-label": "Score of each candidate goal year" }, root);
+  const bars = svg("svg", { viewBox: `0 0 ${W} ${H + 50}`, role: "img", "aria-label": "Score of each candidate goal year" }, root);
   const tools = html("div", { class: "choices" }, root);
   const lower = html("div", { class: "split" }, root);
   const scatter = svg("svg", { viewBox: "0 0 360 360", role: "img", "aria-label": "Value on the tablet against computed value" }, lower);
@@ -165,15 +164,17 @@ function explorer(root) {
     const mark = (year, label, color) => {
       const s = f.scores[year - f.first];
       const top = H - Math.max(2, (Math.max(s, FLOOR) - FLOOR) / -FLOOR * (H - 26));
-      const anchor = year > 235 ? "end" : year < 75 ? "start" : "middle";
+      const anchor = year > 215 ? "end" : year < 95 ? "start" : "middle";
       svg("text", { x: x(year), y: top - 6, "text-anchor": anchor, fill: color, "font-weight": 600 }, bars, label);
     };
-    mark(f.goal, `SE ${f.goal}`, TEAL);
-    if (state.year !== f.goal) mark(state.year, `SE ${state.year}`, RUST);
+    mark(f.goal, `SE ${f.goal} · ${bc(f.goal)}`, TEAL);
+    if (state.year !== f.goal) mark(state.year, `SE ${state.year} · ${bc(state.year)}`, RUST);
     for (let year = 50; year <= 260; year += 30) {
-      svg("text", { x: x(year), y: H + 16, "text-anchor": year === 50 ? "start" : year === 260 ? "end" : "middle", fill: MUTED }, bars, `SE ${year}`);
+      const anchor = year === 50 ? "start" : year === 260 ? "end" : "middle";
+      svg("text", { x: x(year), y: H + 16, "text-anchor": anchor, fill: INK }, bars, `SE ${year}`);
+      svg("text", { x: x(year), y: H + 30, "text-anchor": anchor, fill: MUTED }, bars, `${312 - year} BC`);
     }
-    svg("text", { x: W / 2, y: H + 32, "text-anchor": "middle", fill: MUTED }, bars, "candidate goal year (select a bar)");
+    svg("text", { x: W / 2, y: H + 46, "text-anchor": "middle", fill: MUTED }, bars, "candidate goal year (select a bar)");
     const pad = svg("rect", { x: 0, y: 0, width: W, height: H, fill: "transparent", style: "cursor:pointer" }, bars);
     const yearAt = (ev) => {
       const box = bars.getBoundingClientRect();
@@ -198,7 +199,7 @@ function explorer(root) {
     const fit = fitOf(year);
     const place = year === f.goal ? "the best score" : `score ${(-s).toFixed(1)} below the best`;
     const count = fit ? `${fit.good} of ${fit.rows.length} intervals within 3°` : "the months of the fragment do not fit this year";
-    readout.textContent = `${f.museum}, goal year SE ${year} (${bce(year)}): ${count}; ${place}.`;
+    readout.textContent = `${f.museum}, goal year SE ${year} (${bc(year)}): ${count}; ${place}.`;
   }
 
   function drawScatter() {

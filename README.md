@@ -8,28 +8,28 @@ A Goal-Year Text is a clay tablet that collects old observations of the Moon and
 
 ## Results
 
-Years are in the Seleucid Era (SE). SE 1 began in 311 BCE. The report with the evidence is `report/index.html`.
+Years are in the Seleucid Era (SE). SE 1 began in spring 311 BC, and each SE year covers parts of two of our years. The report with the evidence is `report/index.html`.
 
 Five fragments dated from their lunar intervals (the "Lunar Six"):
 
 | Fragment | Goal year | Margin |
 |---|---|---|
-| BM 35223 (No. 140) | SE 158 | 11.3 |
-| BM 45609 (No. 163) | SE 255 | 8.7 |
-| BM 34132 (No. 115) | SE 97 | 5.7 |
-| BM 34631 (No. 130) | SE 146 | 5.3 |
-| BM 45815 (No. 164) | SE 166 | 5.1 |
+| BM 35223 (No. 140) | SE 158 (154/153 BC) | 11.3 |
+| BM 45609 (No. 163) | SE 255 (57/56 BC) | 8.7 |
+| BM 34132 (No. 115) | SE 97 (215/214 BC) | 5.7 |
+| BM 34631 (No. 130) | SE 146 (166/165 BC) | 5.3 |
+| BM 45815 (No. 164) | SE 166 (146/145 BC) | 5.1 |
 
 Six fragments that repeat a passage of a dated tablet:
 
 | Fragment | Goal year |
 |---|---|
-| BM 34675 (No. 132) | SE 168 |
-| BM 45877 (No. 166) | SE 118 |
-| BM 46103 (No. 170) | SE 168 |
-| BM 34906 (No. 135) | SE 91 |
-| CBS 717 (No. 176) | SE 158 |
-| BM 35168 (No. 139) | SE 129, probable |
+| BM 34675 (No. 132) | SE 168 (144/143 BC) |
+| BM 45877 (No. 166) | SE 118 (194/193 BC) |
+| BM 46103 (No. 170) | SE 168 (144/143 BC) |
+| BM 34906 (No. 135) | SE 91 (221/220 BC) |
+| CBS 717 (No. 176) | SE 158 (154/153 BC) |
+| BM 35168 (No. 139) | SE 129 (183/182 BC), probable |
 
 ## Layout
 

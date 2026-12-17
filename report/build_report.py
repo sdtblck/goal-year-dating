@@ -2,6 +2,7 @@
 
 import base64
 import json
+import re
 from html import escape
 from pathlib import Path
 
@@ -258,13 +259,13 @@ _LUNAR_SUMMARY = [
 ]
 
 _HUBER = [
-    ("BM 35390", "246 to 244 BCE", "The same three years"),
-    ("BM 55554", "591 to 580 BCE", "The same: columns at 591, 590, 581 and 580 BCE"),
-    ("BM 34583 + 35698", "371 BCE?", "The same, in first place"),
-    ("BM 35044", "309 BCE?", "The same, in first place"),
-    ("BM 50753", "552 BCE?", "Second place, 0.3 behind the first"),
-    ("BM 55558", "444 BCE?", "Fourth place"),
-    ("BM 34810", "291 BCE?", "Not in the first five"),
+    ("BM 35390", "246 to 244 BC", "The same three years"),
+    ("BM 55554", "591 to 580 BC", "The same: columns at 591, 590, 581 and 580 BC"),
+    ("BM 34583 + 35698", "371 BC?", "The same, in first place"),
+    ("BM 35044", "309 BC?", "The same, in first place"),
+    ("BM 50753", "552 BC?", "Second place, 0.3 behind the first"),
+    ("BM 55558", "444 BC?", "Fourth place"),
+    ("BM 34810", "291 BC?", "Not in the first five"),
 ]
 
 _GALLERY = [
@@ -276,8 +277,13 @@ _GALLERY = [
 ]
 
 
-def _bce(se: int) -> str:
-    return f"{312 - se}/{311 - se} BCE"
+def _bc(se: int) -> str:
+    return f"{312 - se}/{311 - se} BC"
+
+
+def _with_bc(text: str) -> str:
+    """Add the years BC after each Seleucid Era year in the text."""
+    return re.sub(r"SE (\d+)", lambda m: f"SE {m.group(1)} ({_bc(int(m.group(1)))})", text)
 
 
 def _table(head: tuple[str, ...], rows: list[tuple[str, ...]]) -> str:
@@ -297,7 +303,7 @@ def _figure(number: int, title: str, element_id: str, explain: str) -> str:
 def _gallery() -> str:
     cards = "".join(
         f'<div class="card" data-fragment="{tablet}" role="button" tabindex="0"><img data-img="{photo}" alt="The fragment {museum}, all sides">'
-        f"<div><b>{museum}</b>goal year SE {goal}<br><span>{_bce(goal)}</span></div></div>"
+        f"<div><b>{museum}</b>goal year SE&nbsp;{goal}<br><span>{_bc(goal)}</span></div></div>"
         for tablet, photo, museum, goal in _GALLERY
     )
     return f'<div class="gallery">{cards}</div>'
@@ -361,7 +367,7 @@ def main() -> None:
 <p>The scholars knew that the sky repeats. Venus returns to almost the same place on the same date after 8 years. Jupiter does so after 71 or 83 years, Mercury after 46, Saturn after 59, Mars after 47 or 79, and the Moon after 18.</p>
 <p>They used this to predict. To prepare for a coming year, a scribe copied the old observations that would repeat in that year onto one tablet. The coming year is the <b>goal year</b>, and the tablet is a <b>Goal-Year Text</b>. A text for goal year G has Venus observations from 8 years before G, Moon observations from 18 years before G, and so on.</p>
 <p>The standard edition (Hunger and Sachs, 2006) has 180 Goal-Year Texts. For 84 of them the goal year is lost, because the part of the tablet that named the years is broken off. To date a fragment means to find its goal year. The goal year gives the year of each observation on the fragment. A scribe probably wrote the tablet shortly before its goal year, but a later copy is possible.</p>
-<p>Years in this report are in the Seleucid Era (SE), the count that the scribes used. SE 1 began in 311 BCE.</p>
+<p>The scribes counted years in the Seleucid Era (SE). SE&nbsp;1 began in spring 311 BC. A Babylonian year began in spring, so each SE year covers parts of two of our years. For example, SE&nbsp;255 ran from spring 57 BC to spring 56 BC. This report gives both: SE&nbsp;255 (57/56 BC).</p>
 
 <h2>What the scribes measured</h2>
 <p>Six times each month, the scribes measured how long the Moon and the Sun were apart on the horizon. The unit is the time degree: 1° is 4 minutes. Scholars call these intervals the Lunar Six.</p>
@@ -370,11 +376,11 @@ def main() -> None:
 
 <h2>The method</h2>
 <ol>
-<li><b>Compute.</b> A program computes the six intervals at Babylon for each day from 626 BCE to 75 CE.</li>
+<li><b>Compute.</b> A program computes the six intervals at Babylon for each day from 626 BC to AD 75.</li>
 <li><b>Compare.</b> For each candidate goal year, the program compares the intervals on the fragment with the computed intervals. The Moon data for a goal-year month come from 223 months earlier, which is about 18 years.</li>
 <li><b>Score.</b> Each year gets a score. A close fit gives a high score. The program allows for scribal errors: a few bad values do not ruin a year.</li>
 </ol>
-<p>The <b>margin</b> is the score of the best year minus the score of the second-best year. A large margin means that one year is alone at the top. We searched the goal years SE 50 to 260. The dated Goal-Year Texts have goal years SE 75 to 256.</p>
+<p>The <b>margin</b> is the score of the best year minus the score of the second-best year. A large margin means that one year is alone at the top. We searched the goal years SE&nbsp;50 to 260 (262 to 51 BC). The dated Goal-Year Texts have goal years SE&nbsp;75 to 256 (237 to 55 BC).</p>
 {_figure(2, "Try a year", "fig-explorer", "Each bar is one candidate goal year, and a higher bar is a better fit. The figure cuts off bars that are more than 30 below the best year. In the lower chart, each dot is one interval of the fragment. A dot on the diagonal means that the tablet and the computation agree. For some fragments the second-best year also looks close. The score, which weighs each difference, separates them.")}
 
 <h2>Does the method work?</h2>
@@ -423,7 +429,7 @@ def main() -> None:
 <ul>
 <li>We used the English translations of the online edition, not the tablets.</li>
 <li>The search can have missed printed work.</li>
-<li>The range SE 50 to 260 is an assumption. Without it, BM 35223 and BM 34132 have close competitors centuries earlier.</li>
+<li>The range SE&nbsp;50 to 260 is an assumption. Without it, BM 35223 and BM 34132 have close competitors centuries earlier.</li>
 <li>The tests give 40 right answers of 40 at a margin of 5 or more. That number is too small to exclude an error rate of a few percent.</li>
 <li>Each goal year from a copy depends on the goal year of the dated tablet. Three of the six copies differ from the dated tablet in one or two details.</li>
 </ul>
@@ -440,14 +446,11 @@ def main() -> None:
 <li>Month names: J. M. K. Gray and J. M. Steele, "Studies on Babylonian goal-year astronomy II", Archive for History of Exact Sciences 63 (2009), 611–633.</li>
 <li>The 223-month rule: L. Brack-Bernsen, "Ancient and Modern Utilization of the Lunar Data Recorded on the Babylonian Goal-Year Tablets", SEAC conference, Warsaw 1999, 13–39.</li>
 <li>Photos of British Museum tablets: © The Trustees of the British Museum, CC BY-NC-SA 4.0, from the Electronic Babylonian Library. Photo of CBS 717: Penn Museum, from the Cuneiform Digital Library Initiative.</li>
-<li>Page design after A. Vidyarthi, "BM 32270 and the Babylonian diary of 367 BCE" (2026).</li>
+<li>Page design after A. Vidyarthi, "BM 32270 and the Babylonian diary of 367 BC" (2026).</li>
 </ul>
-</main>
-<script>const DATA = {data};
-const IMG = {json.dumps(_images())};</script>
-<script>{Path("page.js").read_text()}</script>
-</body></html>"""
-    Path("index.html").write_text(html)
+</main>"""
+    scripts = f"<script>const DATA = {data};\nconst IMG = {json.dumps(_images())};</script>\n<script>{Path('page.js').read_text()}</script>\n</body></html>"
+    Path("index.html").write_text(_with_bc(html) + scripts)
 
 
 if __name__ == "__main__":
