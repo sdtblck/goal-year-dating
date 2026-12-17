@@ -349,15 +349,15 @@ def main() -> None:
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dating Babylonian sky records from the Moon</title><style>{Path("page.css").read_text()}</style></head><body><main>
 <h1>Dating Babylonian sky records from the Moon</h1>
-<p class="dek">We dated two undated fragments of Babylonian Goal-Year Texts from their Moon measurements. We propose a year for nine more.</p>
+<p class="dek">We dated seven undated fragments of Babylonian Goal-Year Texts: two from their Moon measurements and five from copies. We propose a probable year for four more.</p>
 <p class="meta">17 December 2026 · draft</p>
 <p class="preface">An AI system (Claude) did this analysis and wrote this report, with direction from a person. A second AI system (Codex) then searched for faults, and we changed the report after its review. Nobody examined the tablets. No specialist has reviewed the results. Corrections are welcome.</p>
 
 <h2>Summary</h2>
-<p class="lead">We dated two Babylonian tablet fragments that the catalogues list as undated. We propose a year for nine more.</p>
+<p class="lead">We dated seven Babylonian tablet fragments that the catalogues list as undated. We propose a probable year for four more.</p>
 <ul>
 <li><b>Two dated and three probable, from the Moon.</b> Each fragment records time intervals between the Moon and the Sun on the horizon. We computed these intervals for each day of seven centuries. For BM 35223 and BM 45609, we found one year that fits much better than every other year, in each test that we made. We call these two fragments dated. For three more fragments, the best year has a smaller lead, and we call these dates probable.</li>
-<li><b>Six proposed, from copies.</b> Each fragment repeats a passage of a tablet that has a year.</li>
+<li><b>Five dated and one probable, from copies.</b> Each fragment repeats a passage of a tablet that has a year. For one fragment, a day number differs, and we call that date probable.</li>
 </ul>
 <p>The lunar method is not new. Huber and Steele published a method of this kind in 2007 for other tablets. Steele wrote then that he hoped someone would apply it to the undated Goal-Year Texts. We found no publication that did so.</p>
 {_gallery()}
@@ -418,7 +418,7 @@ def main() -> None:
 <li><b>Mars, SE 99: one conflict.</b> The text has Mars below the star α Geminorum on month III day 16. The computed Mars is there one month later. We have no explanation.</li>
 </ul></div>
 
-<h2>Six more fragments, with a year from copies</h2>
+<h2>Six more fragments, dated from copies</h2>
 <p>Scribes made several copies of each Goal-Year Text. A program compared the observations in all 180 texts and searched for chains of identical observations. We then read each candidate line by line. Six fragments passed, and twelve candidates failed.</p>
 <p>A shared passage points to one goal year, because each kind of observation enters a Goal-Year Text at one fixed distance. Moon intervals of one year appear only in the text for the goal year 18 years later, Venus observations 8 years later, and Mars star passings 47 years later.</p>
 {_table(("Fragment", "Repeats a passage of", "Goal year", "Passage", "Agreement"), _SUMMARY_ROWS)}
