@@ -14,8 +14,8 @@ Five fragments with a year from their lunar intervals (the "Lunar Six"). "Streng
 
 | Fragment | Goal year | Margin | Strength |
 |---|---|---|---|
-| BM 35223 (No. 140) | SE 158 (154/153 BC) | 11.3 | strong |
-| BM 45609 (No. 163) | SE 255 (57/56 BC) | 8.7 | strong |
+| BM 35223 (No. 140) | SE 158 (154/153 BC) | 11.3 | dated |
+| BM 45609 (No. 163) | SE 255 (57/56 BC) | 8.7 | dated |
 | BM 34132 (No. 115) | SE 97 (215/214 BC) | 5.7 | probable |
 | BM 34631 (No. 130) | SE 146 (166/165 BC) | 5.3 | probable |
 | BM 45815 (No. 164) | SE 166 (146/145 BC) | 5.2 | probable |

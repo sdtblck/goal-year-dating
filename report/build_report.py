@@ -245,8 +245,8 @@ _LUNAR = [
 ]
 
 _LUNAR_SUMMARY = [
-    ("BM 35223 (No. 140)", "SE 158", "8 of 8", "11.3", "2 of 2 month lengths", "strong"),
-    ("BM 45609 (No. 163)", "SE 255", "29 of 35", "8.7", "5 of 6 month lengths", "strong"),
+    ("BM 35223 (No. 140)", "SE 158", "8 of 8", "11.3", "2 of 2 month lengths", "dated"),
+    ("BM 45609 (No. 163)", "SE 255", "29 of 35", "8.7", "5 of 6 month lengths", "dated"),
     ("BM 34132 (No. 115)", "SE 97", "8 of 8", "5.7", "1 of 1 month length", "probable"),
     (
         "BM 34631 (No. 130)",
@@ -349,15 +349,15 @@ def main() -> None:
     html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dating Babylonian sky records from the Moon</title><style>{Path("page.css").read_text()}</style></head><body><main>
 <h1>Dating Babylonian sky records from the Moon</h1>
-<p class="dek">We propose a year for eleven undated fragments of Babylonian Goal-Year Texts. For five of them, the evidence is their Moon measurements.</p>
+<p class="dek">We dated two undated fragments of Babylonian Goal-Year Texts from their Moon measurements. We propose a year for nine more.</p>
 <p class="meta">17 December 2026 · draft</p>
 <p class="preface">An AI system (Claude) did this analysis and wrote this report, with direction from a person. A second AI system (Codex) then searched for faults, and we changed the report after its review. Nobody examined the tablets. No specialist has reviewed the results. Corrections are welcome.</p>
 
 <h2>Summary</h2>
-<p class="lead">We propose a year for eleven Babylonian tablet fragments that the catalogues list as undated.</p>
+<p class="lead">We dated two Babylonian tablet fragments that the catalogues list as undated. We propose a year for nine more.</p>
 <ul>
-<li><b>Five fragments from the Moon.</b> Each fragment records time intervals between the Moon and the Sun on the horizon. We computed these intervals for each day of seven centuries. For two fragments, we found one year that fits much better than every other year, in each test that we made. For three more fragments, the best year has a smaller lead, and we call these dates probable.</li>
-<li><b>Six fragments from copies.</b> Each fragment repeats a passage of a tablet that has a year. One of these dates is only probable.</li>
+<li><b>Two dated and three probable, from the Moon.</b> Each fragment records time intervals between the Moon and the Sun on the horizon. We computed these intervals for each day of seven centuries. For BM 35223 and BM 45609, we found one year that fits much better than every other year, in each test that we made. We call these two fragments dated. For three more fragments, the best year has a smaller lead, and we call these dates probable.</li>
+<li><b>Six proposed, from copies.</b> Each fragment repeats a passage of a tablet that has a year.</li>
 </ul>
 <p>The lunar method is not new. Huber and Steele published a method of this kind in 2007 for other tablets. Steele wrote then that he hoped someone would apply it to the undated Goal-Year Texts. We found no publication that did so.</p>
 {_gallery()}
@@ -402,10 +402,10 @@ def main() -> None:
 </ul>
 {_table(("Tablet", "Huber and Steele (2007)", "This method"), _HUBER)}
 
-<h2>Results: five fragments dated from the Moon</h2>
+<h2>Results: two fragments dated from the Moon, and three probable</h2>
 <p>"No." is the number of the text in the edition. "Intervals that fit" counts the readable intervals, with a known day, that are within 3° of the computed value. The scribes also noted whether a month had 29 or 30 days. The program does not read these notes, so we use them as a separate check. "Strength" is our judgement after the tests in this report.</p>
 {_table(("Fragment", "Goal year", "Intervals that fit", "Margin", "Separate checks", "Strength"), _LUNAR_SUMMARY)}
-<p><b>Two strong dates.</b> For BM 35223 and BM 45609, the program ranked the same year first in each variant of the error model that we tried. This includes a variant with no calibration at all, where the margins are 9.1 and 6.3.</p>
+<p><b>Two dated fragments.</b> For BM 35223 and BM 45609, the program ranked the same year first in each variant of the error model that we tried. This includes a variant with no calibration at all, where the margins are 9.1 and 6.3.</p>
 <p><b>Three probable dates.</b> For BM 34132, BM 34631 and BM 45815, the margins are 5.2 to 5.7, from 8 to 10 intervals. These dates depend on the calibration. With no calibration at all, the program still ranks the year of BM 34132 first, but with a margin of 1.5. It ranks the year of BM 45815 second, and the year of BM 34631 third.</p>
 <p><b>How many fragments we searched.</b> The edition has 94 texts without one certain goal year. Of these, 34 have four or more readable intervals, and the program scored them. Seven have a margin of 5 or more: the five in the table, one that the copies also date (BM 46103), and one where the editor already proposed the same year (BM 35587).</p>
 <p>With the same method, we confirmed a goal year that the editor marked as uncertain: SE 150 for BM 35587 (margin 13.9).</p>
@@ -418,7 +418,7 @@ def main() -> None:
 <li><b>Mars, SE 99: one conflict.</b> The text has Mars below the star α Geminorum on month III day 16. The computed Mars is there one month later. We have no explanation.</li>
 </ul></div>
 
-<h2>Six more fragments, dated from copies</h2>
+<h2>Six more fragments, with a year from copies</h2>
 <p>Scribes made several copies of each Goal-Year Text. A program compared the observations in all 180 texts and searched for chains of identical observations. We then read each candidate line by line. Six fragments passed, and twelve candidates failed.</p>
 <p>A shared passage points to one goal year, because each kind of observation enters a Goal-Year Text at one fixed distance. Moon intervals of one year appear only in the text for the goal year 18 years later, Venus observations 8 years later, and Mars star passings 47 years later.</p>
 {_table(("Fragment", "Repeats a passage of", "Goal year", "Passage", "Agreement"), _SUMMARY_ROWS)}
