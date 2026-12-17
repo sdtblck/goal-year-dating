@@ -81,7 +81,7 @@ The first run computes the six intervals for each day from 626 BCE to 75 CE and 
 
 ## Publish the report
 
-The workflow `.github/workflows/pages.yml` publishes `report/index.html` to GitHub Pages. It does nothing while the repository is private. To publish, run these commands on a machine where `gh` is logged in as the owner:
+The workflow `.github/workflows/pages.yml` publishes `report/index.html` and `report/transcript.html` (the redacted transcript of the session) to GitHub Pages. It does nothing while the repository is private. To publish, run these commands on a machine where `gh` is logged in as the owner:
 
 ```bash
 gh repo edit sdtblck/goal-year-dating --visibility public --accept-visibility-change-consequences
