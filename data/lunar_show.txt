@@ -1,0 +1,81 @@
+X600002 ADART 6 2    BM 34070 + 77239 + 77254 goal=SE 79       items=70 best SE 79 margin  72.9 next [(132, -72.9), (80, -88.3), (115, -92.0)] OK
+X600010 ADART 6 10   BM 35388                 goal=SE 96       items=65 best SE 96 margin  62.3 next [(97, -62.3), (229, -84.7), (149, -84.8)] OK
+X600020 ADART 6 20   BM 32222                 goal=SE 108      items=65 best SE 118 margin  51.4 next [(250, -51.4), (64, -51.9), (65, -66.4)] OK
+X600039 ADART 6 39   BM 33823                 goal=SE 144      items=48 best SE 144 margin  46.9 next [(91, -46.9), (197, -51.2), (180, -58.0)] OK
+X600050 ADART 6 50   BM 34615                 goal=SE 168      items=39 best SE 168 margin  45.9 next [(115, -45.9), (167, -51.5), (132, -51.9)] OK
+X600078 ADART 6 77   BM 35420                 goal=SE 207      items=41 best SE 207 margin  44.0 next [(153, -44.0), (154, -68.1), (56, -71.5)] OK
+X600048 ADART 6 48   BM 34044                 goal=SE 168      items=35 best SE 168 margin  40.2 next [(115, -40.2), (167, -40.9), (132, -47.2)] OK
+X600035 ADART 6 35   BM 34579 + 36006         goal=SE 140      items=50 best SE 140 margin  38.0 next [(87, -38.0), (139, -46.7), (176, -61.7)] OK
+X600007 ADART 6 7    BM 34625 + 34741 + 55543 goal=SE 91       items=42 best SE 91 margin  29.6 next [(145, -29.6), (55, -57.0), (153, -60.3)] OK
+X600054 ADART 6 54   BM 33472 + 33524 + 33721 goal=SE 175      items=40 best SE 175 margin  22.1 next [(121, -22.1), (122, -28.4), (254, -36.6)] OK
+X600042 ADART 6 42   BM 35587                 goal=SE 150?     items=18 best SE 150 margin  13.9 next [(186, -13.9), (114, -15.9), (115, -17.4)] 
+X600029 ADART 6 29   BM 32293                 goal=SE 134      items=35 best SE 134 margin  13.3 next [(80, -13.3), (81, -23.8), (133, -34.0)] OK
+X600080 ADART 6 79   BM 33457 + 47916         goal=SE 211      items=22 best SE 211 margin  12.9 next [(158, -12.9), (121, -16.1), (175, -21.6)] OK
+X600032 ADART 6 32   BM 55560                 goal=SE 135      items=10 best SE 135 margin  12.6 next [(118, -12.6), (99, -13.2), (171, -13.4)] OK
+X600008 ADART 6 8    BM 55519                 goal=SE 94       items=22 best SE 94 margin  12.5 next [(148, -12.5), (166, -25.3), (95, -28.9)] OK
+X600057 ADART 6 57   BM 35036 (+) 35334 + 356 goal=SE 181      items=15 best SE 181 margin  11.7 next [(128, -11.7), (126, -17.0), (93, -18.6)] OK
+X600142 ADART 6 140  BM 35223                 goal=?           items=11 best SE 158 margin  11.3 next [(60, -11.3), (211, -11.6), (196, -12.1)] 
+X600031 ADART 6 31   BM 34048                 goal=SE 135      items=21 best SE 135 margin  11.2 next [(134, -11.2), (187, -15.0), (258, -22.7)] OK
+X600070 ADART 6 69   BM 34034                 goal=SE 194      items=61 best SE 194 margin  10.7 next [(140, -10.7), (193, -46.8), (141, -56.4)] OK
+X600009 ADART 6 9    BM 34691 + 45809         goal=SE 95       items=16 best SE 95 margin   9.9 next [(96, -9.9), (202, -18.3), (228, -19.1)] OK
+X600037 ADART 6 37   BM 55515 + 55521         goal=SE 142      items=23 best SE 142 margin   9.8 next [(88, -9.8), (178, -30.6), (256, -31.4)] OK
+X600069 ADART 6 68   BM 38405                 goal=SE 192      items=16 best SE 192 margin   9.8 next [(120, -9.8), (68, -9.8), (254, -10.1)] OK
+X600046 ADART 6 46   BM 34603                 goal=SE 160      items=25 best SE 160 margin   9.7 next [(88, -9.7), (213, -17.0), (107, -17.2)] OK
+X600165 ADART 6 163  BM 45609                 goal=?           items=36 best SE 255 margin   8.7 next [(69, -8.7), (123, -15.4), (70, -20.7)] 
+X600005 ADART 6 5    BM 32154 + 32408         goal=SE 81       items=35 best SE 81 margin   8.6 next [(80, -8.6), (134, -11.1), (213, -14.9)] OK
+X600034 ADART 6 34   BM 55533                 goal=SE 139      items=16 best SE 139 margin   8.5 next [(158, -8.5), (148, -12.8), (229, -13.0)] OK
+X600117 ADART 6 115  BM 34132                 goal=?           items= 8 best SE 97 margin   5.7 next [(229, -5.7), (80, -7.2), (210, -8.2)] 
+X600172 ADART 6 170  BM 46103                 goal=?           items=17 best SE 168 margin   5.7 next [(204, -5.7), (205, -6.1), (115, -6.9)] 
+X600132 ADART 6 130  BM 34631                 goal=?           items= 9 best SE 146 margin   5.3 next [(217, -5.3), (110, -5.4), (85, -5.5)] 
+X600166 ADART 6 164  BM 45815                 goal=?           items=10 best SE 166 margin   5.1 next [(229, -5.1), (201, -9.1), (69, -9.4)] 
+X600075 ADART 6 74   BM 40086 + 40110         goal=SE 202      items=26 best SE 202 margin   4.7 next [(148, -4.7), (201, -21.1), (149, -27.0)] OK
+X600017 ADART 6 17   BM 35181                 goal=SE 107      items= 9 best SE 107 margin   4.6 next [(231, -4.6), (160, -8.9), (178, -9.7)] OK
+X600016 ADART 6 16   BM 32495 (+) 32504       goal=SE 107      items=11 best SE 107 margin   4.2 next [(235, -4.2), (160, -6.1), (156, -6.8)] OK
+X600045 ADART 6 45   BM 34932; BM 40866 + 411 goal=SE 158      items=12 best SE 158 margin   4.1 next [(232, -4.1), (177, -5.8), (97, -5.8)] OK
+X600040 ADART 6 40   BM 34163                 goal=SE 144      items=13 best SE 144 margin   3.5 next [(126, -3.5), (180, -7.5), (181, -7.9)] OK
+X600022 ADART 6 22   BM 34149                 goal=SE 122      items=22 best SE 122 margin   3.3 next [(60, -3.3), (103, -7.3), (215, -11.1)] OK
+X600126 ADART 6 124  BM 34378                 goal=?           items= 8 best SE 122 margin   3.0 next [(254, -3.0), (121, -3.9), (175, -4.2)] 
+X600100 ADART 6 98   BM 32426                 goal=?           items= 6 best SE 106 margin   2.8 next [(230, -2.8), (200, -4.0), (158, -4.3)] 
+X600137 ADART 6 135  BM 34906                 goal=?           items= 8 best SE 186 margin   2.5 next [(213, -2.5), (151, -3.1), (239, -3.3)] 
+X600109 ADART 6 107  BM 32941                 goal=?           items= 8 best SE 141 margin   2.4 next [(177, -2.4), (194, -3.5), (140, -3.6)] 
+X600052 ADART 6 52   BM 34145                 goal=SE 170      items=25 best SE 170 margin   2.1 next [(62, -2.1), (151, -2.3), (115, -5.1)] OK
+X600044 ADART 6 44   BM 45651                 goal=SE 155      items=10 best SE 208 margin   2.1 next [(172, -2.1), (155, -3.5), (102, -3.7)] WRONG (true rank 3)
+X600133 ADART 6 131  BM 34649                 goal=?           items= 4 best SE 166 margin   2.1 next [(197, -2.1), (250, -2.6), (140, -2.9)] 
+X600067 ADART 6 66   BM 33481                 goal=SE 191      items= 7 best SE 126 margin   2.0 next [(91, -2.0), (139, -2.7), (227, -3.1)] WRONG (true rank 25)
+X600136 ADART 6 134  BM 34889                 goal=?           items= 5 best SE 213 margin   1.6 next [(195, -1.6), (248, -2.3), (123, -3.0)] 
+X600127 ADART 6 125  BM 34397                 goal=?           items=10 best SE 136 margin   1.5 next [(228, -1.5), (193, -4.8), (250, -7.8)] 
+X600014 ADART 6 14   BM 45787 + 46057         goal=SE 105      items=11 best SE 105 margin   1.5 next [(142, -1.5), (125, -3.8), (104, -5.5)] OK
+X600105 ADART 6 103  BM 32547                 goal=?           items= 7 best SE 120 margin   1.5 next [(65, -1.5), (94, -1.6), (226, -3.2)] 
+X600027 ADART 6 27   BM 45786 + 45909  + 4611 goal=SE 129      items=13 best SE 129 margin   1.5 next [(75, -1.5), (76, -7.1), (148, -7.5)] OK
+X600062 ADART 6 62   BM 34658 + 35787  (+) BM goal=SE 186      items=17 best SE 186 margin   1.4 next [(124, -1.4), (185, -5.4), (94, -6.3)] OK
+X600119 ADART 6 117  BM 34238                 goal=?           items= 6 best SE 125 margin   1.3 next [(64, -1.3), (196, -1.4), (233, -1.5)] 
+X600141 ADART 6 139  BM 35168                 goal=?           items= 4 best SE 129 margin   1.3 next [(137, -1.3), (75, -1.8), (58, -2.4)] 
+X600003 ADART 6 3    BM 32228                 goal=SE 79       items= 4 best SE 229 margin   1.2 next [(140, -1.2), (177, -1.2), (63, -1.2)] WRONG (true rank 29)
+X600129 ADART 6 127  BM 34422                 goal=?           items= 5 best SE 153 margin   1.1 next [(134, -1.1), (189, -2.3), (232, -2.3)] 
+X600113 ADART 6 111  BM 33604                 goal=?           items= 6 best SE 191 margin   1.1 next [(138, -1.1), (137, -4.7), (77, -5.0)] 
+X600049 ADART 6 49   BM 34595                 goal=SE 168      items=11 best SE 168 margin   1.1 next [(159, -1.1), (221, -2.6), (189, -3.2)] OK
+X600169 ADART 6 167  BM 45880                 goal=?           items= 7 best SE 157 margin   1.0 next [(120, -1.0), (84, -2.4), (176, -4.1)] 
+X600115 ADART 6 113  BM 33756                 goal=?           items= 6 best SE 209 margin   1.0 next [(156, -1.0), (77, -2.6), (210, -4.5)] 
+X600144 ADART 6 142  BM 35295                 goal=?           items= 4 best SE 89 margin   1.0 next [(221, -1.0), (98, -1.6), (151, -1.6)] 
+X600083 ADART 6 82   CBS 17                   goal=SE 225      items=19 best SE 225 margin   0.8 next [(208, -0.8), (94, -1.8), (235, -3.6)] OK
+X600178 ADART 6 176  CBS 717                  goal=?           items= 7 best SE 159 margin   0.8 next [(158, -0.8), (177, -2.4), (175, -4.6)] 
+X600079 ADART 6 78   BM 45773                 goal=SE 207      items=12 best SE 153 margin   0.8 next [(207, -0.8), (117, -5.8), (83, -9.0)] WRONG (true rank 2)
+X600102 ADART 6 100  BM 32457                 goal=?           items= 7 best SE 71 margin   0.7 next [(166, -0.7), (150, -1.4), (220, -1.7)] 
+X600103 ADART 6 101  BM 32512                 goal=?           items= 8 best SE 147 margin   0.7 next [(75, -0.7), (173, -1.2), (50, -1.6)] 
+X600167 ADART 6 165  BM 45824                 goal=?           items= 8 best SE 121 margin   0.7 next [(175, -0.7), (218, -1.2), (50, -2.0)] 
+X600063 ADART 6 63A  BM 34646 + 35026         goal=SE 187      items= 9 best SE 142 margin   0.6 next [(126, -0.6), (89, -1.1), (203, -1.6)] WRONG (true rank 120)
+X600089 ADART 6 88   BM 35317                 goal=SE 245      items= 7 best SE 229 margin   0.5 next [(96, -0.5), (60, -1.1), (230, -1.4)] WRONG (true rank 12)
+X600152 ADART 6 150  BM 37105                 goal=?           items= 4 best SE 232 margin   0.5 next [(214, -0.5), (85, -0.7), (199, -0.7)] 
+X600138 ADART 6 136  BM 34956                 goal=?           items= 6 best SE 122 margin   0.5 next [(158, -0.5), (69, -0.7), (254, -2.6)] 
+X600021 ADART 6 21   BM 32566                 goal=SE 120      items= 4 best SE 190 margin   0.4 next [(228, -0.4), (120, -1.1), (191, -1.3)] WRONG (true rank 3)
+X600122 ADART 6 120  BM 34301                 goal=?           items=10 best SE 126 margin   0.3 next [(72, -0.3), (197, -0.5), (162, -1.2)] 
+X600146 ADART 6 144  BM 35917                 goal=?           items= 5 best SE 235 margin   0.3 next [(181, -0.3), (127, -1.1), (67, -1.8)] 
+X600047 ADART 6 47   BM 34037                 goal=SE 167      items= 6 best SE 53 margin   0.3 next [(167, -0.3), (238, -1.0), (166, -1.9)] WRONG (true rank 2)
+X600140 ADART 6 138  BM 35121                 goal=?           items= 4 best SE 212 margin   0.2 next [(233, -0.2), (146, -0.3), (128, -0.4)] 
+X600028 ADART 6 28   BM 45626                 goal=SE 131      items= 5 best SE 131 margin   0.2 next [(53, -0.2), (238, -0.3), (52, -1.1)] OK
+X600130 ADART 6 128  BM 34430                 goal=?           items= 6 best SE 113 margin   0.2 next [(169, -0.2), (60, -0.6), (202, -0.9)] 
+X600001 ADART 6 1    HG-x (Musée des Antiquit goal=SE 75       items=13 best SE 227 margin   0.1 next [(76, -0.1), (191, -0.9), (137, -3.6)] WRONG (true rank 146)
+X600061 ADART 6 61   BM 34969 + 35467         goal=SE 185      items= 4 best SE 62 margin   0.1 next [(194, -0.1), (247, -0.2), (115, -0.5)] WRONG (true rank 28)
+X600180 ADART 6 178  Rm 835                   goal=?           items= 4 best SE 72 margin   0.0 next [(240, -0.0), (172, -0.1), (226, -0.4)] 
+X600151 ADART 6 149  BM 37005                 goal=?           items= 6 best SE 71 margin   0.0 next [(204, -0.0), (72, -0.2), (55, -1.1)] 
+X600023 ADART 6 23   BM 34216 + 35080         goal=SE 122      items= 4 best SE 160 margin   0.0 next [(72, -0.0), (122, -0.1), (55, -0.2)] WRONG (true rank 3)

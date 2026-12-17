@@ -1,0 +1,662 @@
+{
+ "X600117": {
+  "museum": "BM 34132",
+  "goal": 97,
+  "rows": [
+   {
+    "month": "(lost)",
+    "source": "SE 79 III",
+    "day": 15,
+    "kind": "moonrise to sunset",
+    "low": 4.0,
+    "high": 4.0,
+    "computed": 4.9
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 79 III",
+    "day": 15,
+    "kind": "sunrise to moonset",
+    "low": 4.666666666666667,
+    "high": 4.666666666666667,
+    "computed": 4.7
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 79 III",
+    "day": 16,
+    "kind": "sunset to moonrise",
+    "low": 9.666666666666666,
+    "high": 9.666666666666666,
+    "computed": 10.2
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 79 III",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 17.166666666666668,
+    "high": 17.166666666666668,
+    "computed": 18.7
+   },
+   {
+    "month": "IV",
+    "source": "SE 79 IV",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 20.0,
+    "high": 20.0,
+    "computed": 22.6
+   },
+   {
+    "month": "IV",
+    "source": "SE 79 IV",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 7.5,
+    "high": 7.5,
+    "computed": 8.3
+   },
+   {
+    "month": "IV",
+    "source": "SE 79 IV",
+    "day": 14,
+    "kind": "moonset to sunrise",
+    "low": 2.6666666666666665,
+    "high": 2.6666666666666665,
+    "computed": 2.2
+   },
+   {
+    "month": "IV",
+    "source": "SE 79 IV",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 6.0,
+    "high": 6.0,
+    "computed": 5.6
+   }
+  ]
+ },
+ "X600132": {
+  "museum": "BM 34631",
+  "goal": 146,
+  "rows": [
+   {
+    "month": "V",
+    "source": "SE 128 V",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 17.0,
+    "high": 17.0,
+    "computed": 14.6
+   },
+   {
+    "month": "V",
+    "source": "SE 128 V",
+    "day": 12,
+    "kind": "moonset to sunrise",
+    "low": 3.0,
+    "high": 3.8333333333333335,
+    "computed": 2.6
+   },
+   {
+    "month": "V",
+    "source": "SE 128 V",
+    "day": 14,
+    "kind": "sunset to moonrise",
+    "low": 3.0,
+    "high": 3.0,
+    "computed": 3.0
+   },
+   {
+    "month": "V",
+    "source": "SE 128 V",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 8.5,
+    "high": 8.5,
+    "computed": 9.8
+   },
+   {
+    "month": "VI",
+    "source": "SE 128 VI",
+    "day": 12,
+    "kind": "moonset to sunrise",
+    "low": 11.5,
+    "high": 11.5,
+    "computed": 11.8
+   },
+   {
+    "month": "VI",
+    "source": "SE 128 VI",
+    "day": 13,
+    "kind": "sunrise to moonset",
+    "low": 1.1666666666666667,
+    "high": 1.1666666666666667,
+    "computed": 1.0
+   },
+   {
+    "month": "VI",
+    "source": "SE 128 VI",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 2.0,
+    "high": 2.0,
+    "computed": 1.9
+   },
+   {
+    "month": "VI",
+    "source": "SE 128 VI",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 7.0,
+    "high": 7.0,
+    "computed": 6.2
+   },
+   {
+    "month": "VI",
+    "source": "SE 128 VI",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 16.0,
+    "high": 16.0,
+    "computed": 17.5
+   }
+  ]
+ },
+ "X600142": {
+  "museum": "BM 35223",
+  "goal": 158,
+  "rows": [
+   {
+    "month": "VII",
+    "source": "SE 140 VII",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 8.5,
+    "high": 8.5,
+    "computed": 7.4
+   },
+   {
+    "month": "VII",
+    "source": "SE 140 VII",
+    "day": 13,
+    "kind": "moonset to sunrise",
+    "low": 2.0,
+    "high": 2.0,
+    "computed": 1.1
+   },
+   {
+    "month": "VII",
+    "source": "SE 140 VII",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 1.3333333333333333,
+    "high": 1.3333333333333333,
+    "computed": 1.6
+   },
+   {
+    "month": "VII",
+    "source": "SE 140 VII",
+    "day": 14,
+    "kind": "sunrise to moonset",
+    "low": 13.0,
+    "high": 13.0,
+    "computed": 15.8
+   },
+   {
+    "month": "VII",
+    "source": "SE 140 VII",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 5.0,
+    "high": 5.0,
+    "computed": 6.6
+   },
+   {
+    "month": "VII",
+    "source": "SE 140 VII",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 19.0,
+    "high": 19.0,
+    "computed": 17.3
+   },
+   {
+    "month": "VIII",
+    "source": "SE 140 VIII",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 10.0,
+    "high": 10.0,
+    "computed": 9.4
+   },
+   {
+    "month": "XI",
+    "source": "SE 140 XI",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 9.0,
+    "high": 9.0,
+    "computed": 10.2
+   }
+  ]
+ },
+ "X600165": {
+  "museum": "BM 45609",
+  "goal": 255,
+  "rows": [
+   {
+    "month": "II",
+    "source": "SE 237 II",
+    "day": 15,
+    "kind": "moonrise to sunset",
+    "low": 19.0,
+    "high": 19.0,
+    "computed": 9.0
+   },
+   {
+    "month": "II",
+    "source": "SE 237 II",
+    "day": 15,
+    "kind": "moonset to sunrise",
+    "low": 2.3333333333333335,
+    "high": 2.3333333333333335,
+    "computed": 2.2
+   },
+   {
+    "month": "II",
+    "source": "SE 237 II",
+    "day": 16,
+    "kind": "sunset to moonrise",
+    "low": 12.0,
+    "high": 12.0,
+    "computed": 7.3
+   },
+   {
+    "month": "III",
+    "source": "SE 237 III",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 17.0,
+    "high": 17.0,
+    "computed": 18.6
+   },
+   {
+    "month": "III",
+    "source": "SE 237 III",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 15.0,
+    "high": 15.0,
+    "computed": 15.1
+   },
+   {
+    "month": "III",
+    "source": "SE 237 III",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 1.0,
+    "high": 1.0,
+    "computed": 0.7
+   },
+   {
+    "month": "VI",
+    "source": "SE 237 VI",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 13.333333333333334,
+    "high": 13.333333333333334,
+    "computed": 11.9
+   },
+   {
+    "month": "VI",
+    "source": "SE 237 VI",
+    "day": 12,
+    "kind": "moonset to sunrise",
+    "low": 5.5,
+    "high": 5.5,
+    "computed": 4.0
+   },
+   {
+    "month": "VI",
+    "source": "SE 237 VI",
+    "day": 13,
+    "kind": "moonrise to sunset",
+    "low": 6.5,
+    "high": 6.5,
+    "computed": 5.7
+   },
+   {
+    "month": "VI",
+    "source": "SE 237 VI",
+    "day": 13,
+    "kind": "sunrise to moonset",
+    "low": 10.0,
+    "high": 10.0,
+    "computed": 12.8
+   },
+   {
+    "month": "VI",
+    "source": "SE 237 VI",
+    "day": 14,
+    "kind": "sunset to moonrise",
+    "low": 4.0,
+    "high": 4.0,
+    "computed": 3.5
+   },
+   {
+    "month": "VI",
+    "source": "SE 237 VI",
+    "day": 26,
+    "kind": "moonrise to sunrise",
+    "low": 17.0,
+    "high": 17.0,
+    "computed": 18.0
+   },
+   {
+    "month": "VII",
+    "source": "SE 237 VII",
+    "day": 12,
+    "kind": "moonset to sunrise",
+    "low": 9.666666666666666,
+    "high": 9.666666666666666,
+    "computed": 10.6
+   },
+   {
+    "month": "VII",
+    "source": "SE 237 VII",
+    "day": 13,
+    "kind": "moonrise to sunset",
+    "low": 10.5,
+    "high": 10.5,
+    "computed": 9.9
+   },
+   {
+    "month": "VII",
+    "source": "SE 237 VII",
+    "day": 13,
+    "kind": "sunrise to moonset",
+    "low": 11.333333333333334,
+    "high": 11.333333333333334,
+    "computed": 5.7
+   },
+   {
+    "month": "VII",
+    "source": "SE 237 VII",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 21.0,
+    "high": 21.0,
+    "computed": 14.5
+   },
+   {
+    "month": "VIII",
+    "source": "SE 237 VIII",
+    "day": 12,
+    "kind": "moonset to sunrise",
+    "low": 1.5,
+    "high": 1.5,
+    "computed": 1.7
+   },
+   {
+    "month": "VIII",
+    "source": "SE 237 VIII",
+    "day": 13,
+    "kind": "moonrise to sunset",
+    "low": 3.3333333333333335,
+    "high": 3.3333333333333335,
+    "computed": 3.7
+   },
+   {
+    "month": "VIII",
+    "source": "SE 237 VIII",
+    "day": 13,
+    "kind": "sunrise to moonset",
+    "low": 12.0,
+    "high": 12.0,
+    "computed": 13.7
+   },
+   {
+    "month": "VIII",
+    "source": "SE 237 VIII",
+    "day": 14,
+    "kind": "sunset to moonrise",
+    "low": 8.0,
+    "high": 8.0,
+    "computed": 8.1
+   },
+   {
+    "month": "VIII",
+    "source": "SE 237 VIII",
+    "day": 26,
+    "kind": "moonrise to sunrise",
+    "low": 23.0,
+    "high": 23.0,
+    "computed": 25.1
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 237 X",
+    "day": 13,
+    "kind": "moonset to sunrise",
+    "low": 6.333333333333333,
+    "high": 6.333333333333333,
+    "computed": 6.5
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 237 X",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 12.833333333333334,
+    "high": 12.833333333333334,
+    "computed": 3.6
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 237 X",
+    "day": 14,
+    "kind": "sunrise to moonset",
+    "low": 4.333333333333333,
+    "high": 4.333333333333333,
+    "computed": 3.6
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 237 X",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 9.333333333333334,
+    "high": 9.333333333333334,
+    "computed": 10.3
+   },
+   {
+    "month": "(lost)",
+    "source": "SE 237 X",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 12.833333333333334,
+    "high": 12.833333333333334,
+    "computed": 25.1
+   },
+   {
+    "month": "XI",
+    "source": "SE 237 XI",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 22.833333333333332,
+    "high": 22.833333333333332,
+    "computed": 25.0
+   },
+   {
+    "month": "XI",
+    "source": "SE 237 XI",
+    "day": 13,
+    "kind": "moonrise to sunset",
+    "low": 11.0,
+    "high": 11.0,
+    "computed": 13.3
+   },
+   {
+    "month": "XI",
+    "source": "SE 237 XI",
+    "day": 13,
+    "kind": "moonset to sunrise",
+    "low": 4.0,
+    "high": 4.0,
+    "computed": 5.1
+   },
+   {
+    "month": "XI",
+    "source": "SE 237 XI",
+    "day": 14,
+    "kind": "sunrise to moonset",
+    "low": 5.0,
+    "high": 5.0,
+    "computed": 2.5
+   },
+   {
+    "month": "XI",
+    "source": "SE 237 XI",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 18.0,
+    "high": 18.0,
+    "computed": 16.1
+   },
+   {
+    "month": "XII",
+    "source": "SE 237 XII",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 19.0,
+    "high": 19.0,
+    "computed": 17.8
+   },
+   {
+    "month": "XII",
+    "source": "SE 237 XII",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 10.0,
+    "high": 10.0,
+    "computed": 9.5
+   },
+   {
+    "month": "XII",
+    "source": "SE 237 XII",
+    "day": 14,
+    "kind": "moonset to sunrise",
+    "low": 5.333333333333333,
+    "high": 5.333333333333333,
+    "computed": 3.8
+   },
+   {
+    "month": "XII",
+    "source": "SE 237 XII",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 3.0,
+    "high": 3.8333333333333335,
+    "computed": 3.5
+   }
+  ]
+ },
+ "X600166": {
+  "museum": "BM 45815",
+  "goal": 166,
+  "rows": [
+   {
+    "month": "VII",
+    "source": "SE 148 VII",
+    "day": 13,
+    "kind": "moonrise to sunset",
+    "low": 2.5,
+    "high": 2.5,
+    "computed": 2.6
+   },
+   {
+    "month": "VII",
+    "source": "SE 148 VII",
+    "day": 13,
+    "kind": "sunrise to moonset",
+    "low": 9.0,
+    "high": 9.0,
+    "computed": 8.3
+   },
+   {
+    "month": "VII",
+    "source": "SE 148 VII",
+    "day": 14,
+    "kind": "sunset to moonrise",
+    "low": 7.0,
+    "high": 7.0,
+    "computed": 7.5
+   },
+   {
+    "month": "VII",
+    "source": "SE 148 VII",
+    "day": 27,
+    "kind": "moonrise to sunrise",
+    "low": 13.0,
+    "high": 13.0,
+    "computed": 13.8
+   },
+   {
+    "month": "VIII",
+    "source": "SE 148 VIII",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 13.0,
+    "high": 13.833333333333334,
+    "computed": 12.6
+   },
+   {
+    "month": "XI",
+    "source": "SE 148 XI",
+    "day": 1,
+    "kind": "sunset to moonset",
+    "low": 12.0,
+    "high": 12.0,
+    "computed": 13.2
+   },
+   {
+    "month": "XI",
+    "source": "SE 148 XI",
+    "day": 14,
+    "kind": "moonrise to sunset",
+    "low": 11.0,
+    "high": 11.0,
+    "computed": 11.2
+   },
+   {
+    "month": "XI",
+    "source": "SE 148 XI",
+    "day": 14,
+    "kind": "moonset to sunrise",
+    "low": 6.5,
+    "high": 6.5,
+    "computed": 4.5
+   },
+   {
+    "month": "XI",
+    "source": "SE 148 XI",
+    "day": 15,
+    "kind": "sunset to moonrise",
+    "low": 4.0,
+    "high": 4.0,
+    "computed": 1.5
+   },
+   {
+    "month": "XI",
+    "source": "SE 148 XI",
+    "day": 16,
+    "kind": "sunrise to moonset",
+    "low": 6.0,
+    "high": 6.833333333333333,
+    "computed": 13.7
+   }
+  ]
+ }
+}

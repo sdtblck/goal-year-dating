@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Third-party material: see README.md for how to get it.
+Babylonian_Dating/
+literature/
+oracc-download/
+images/*.jpg
+# Caches that the scripts rebuild.
+data/lunar_tables.npz
+data/diary_texts.jsonl
+data/adart5_fetch.log

@@ -1,0 +1,85 @@
+ 14.0 n=2 ADART 6 1 (HG-x (Musée des Antiquités, Rouen); SE 75) ~ AD -288 SE 23 | goal SE 75 diff 52 BAD
+       sunset to moonset 16° VII 30 0
+       sunrise to moonset 12° VII 14 0
+  8.0 n=2 ADART 6 2 (BM 34070 + 77239 + 77254; SE 79) ~ -118A SE 193 | goal SE 79 diff -114 BAD
+       sunset to moonrise 5° II 16 0
+       moonrise to sunrise 15° II 27 0
+ 11.0 n=2 ADART 6 5 (BM 32154 + 32408; SE 81) ~ -108A SE 203 | goal SE 81 diff -122 BAD
+       sunrise to moonset 5° VII 15 30
+       sunset to moonrise 8° IV 16 30
+ 12.5 n=2 ADART 6 5 (BM 32154 + 32408; SE 81) ~ AD -322D SE -11 | goal SE 81 diff 92 BAD
+       last appearance Aquarius X 23 mercury west
+       first appearance Aquarius XI 11 mercury east
+ 12.5 n=2 ADART 6 7 (BM 34625 + 34741 + 55543; SE 91) ~ AD -201B SE 110 | goal SE 91 diff -19 BAD
+       sunset to moonset 17° X 30 0
+       moonset to sunrise 9° X 14 0
+ 17.0 n=2 ADART 6 10 (BM 35388; SE 96) ~ AD -346 SE -35 | goal SE 96 diff 131 BAD
+       sunset to moonrise 3° IX 14 0
+       sunrise to moonset 11° IX 14 0
+ 11.5 n=2 ADART 6 12 (BM 41643; SE 97) ~ AD -261C SE 50 | goal SE 97 diff 47 OK
+       pass above α Leonis VI 17 mars 8finger
+       pass above ρ Leonis VI 28 mars
+  8.5 n=2 ADART 6 37 (BM 55515 + 55521; SE 142) ~ -122D SE 189 | goal SE 142 diff -47 BAD
+       pass below β Tauri IV 7 mars 21⁄2cubit
+       pass above ζ Tauri IV 12 mars
+  9.5 n=2 ADART 6 39 (BM 33823; SE 144) ~ -132B SE 179 | goal SE 144 diff -35 BAD
+       moonrise to sunset 6° VI 15 0
+       moonrise to sunrise 21° VI 27 0
+ 13.0 n=2 ADART 6 68 (BM 38405; SE 192) ~ -137A SE 174 | goal SE 192 diff 18 OK
+       moonset to sunrise 4° II 14 0
+       moonrise to sunset 1° II 15 0
+ 18.0 n=2 ADART 6 69 (BM 34034; SE 194) ~ -163C1 SE 148 | goal SE 194 diff 46 OK
+       first appearance Capricorn XI 10 mercury east
+       pass behind β Capricorni XI 10 mercury 3cubit
+ 10.0 n=2 ADART 6 77 (BM 35420; SE 207) ~ AD -184B SE 127 | goal SE 207 diff 80 BAD
+       sunrise to moonset 8° X 15
+       sunset to moonrise 9° X 16 0
+ 11.5 n=2 ADART 6 77 (BM 35420; SE 207) ~ -122D SE 189 | goal SE 207 diff 18 OK
+       moonrise to sunset 2° V 14 20
+       sunset to moonrise 7° V 15 0
+ 13.0 n=2 ADART 6 79 (BM 33457 + 47916; SE 211) ~ -118A SE 193 | goal SE 211 diff 18 OK
+       moonset to sunrise 5° I 14 20
+       moonrise to sunset 10° I 15 0
+ 12.5 n=2 ADART 5 40 (BM 40091; None) ~ -141A SE 170 | 
+       moonrise to sunset 9° X 13 0
+       sunset to moonrise 3° X 14 0
+ 12.5 n=2 ADART 5 43 (BM 34583 + 35698; None) ~ AD -193C SE 118 | 
+       moonset to sunrise 6° VIII 14 0
+       sunrise to moonset 8° VIII 15 0
+  9.5 n=2 ADART 5 48 (BM 50753; None) ~ AD -170A SE 141 | 
+       sunset to moonrise 4° II 16 0
+       sunset to moonrise 15° III 16 0
+ 17.0 n=2 ADART 5 49 (BM 55554; None) ~ -144 SE 167 | 
+       moonrise to sunrise 15° VIII 27 0
+       sunset to moonset 13° IX 30 0
+ 12.5 n=2 ADART 5 49 (BM 55554; None) ~ AD -191B SE 120 | 
+       moonset to sunrise 8° IV 12 0
+       sunrise to moonset 6° IV 13 0
+ 16.5 n=2 ADART 5 49 (BM 55554; None) ~ -85C1 SE 226 | 
+       moonset to sunrise 4° XI 14 0
+       sunrise to moonset 7° XI 15 0
+  8.0 n=2 ADART 5 50 (BM 55558; None) ~ AD -266A SE 45 | 
+       sunrise to moonset 4° VII 14 0
+       sunset to moonrise 15° X 15 0
+ 17.5 n=3 ADART 5 55 (BM 33066; None) ~ AD -225 SE 86 | 
+       moonrise to sunrise 15° III 27 0
+       moonrise to sunset 4° IV 14 0
+       sunrise to moonset 4° IV 14 0
+ 12.0 n=2 ADART 5 55 (BM 33066; None) ~ -140C SE 171 | 
+       moonrise to sunset 1° VIII 15 0
+       sunset to moonrise 14° VIII 16 0
+ 14.0 n=2 ADART 5 55 (BM 33066; None) ~ AD -288 SE 23 | 
+       sunset to moonset 16° VII 30 0
+       sunrise to moonset 12° VII 14 0
+  9.5 n=2 ADART 5 56 (A: BM 45674; B: BM 32299; C: BM 42083; None) ~ AD -567 SE -256 | 
+       sunset to moonset 20° III 30 0
+       sunset to moonset 25° XII 30 0
+ 10.5 n=2 ADART 5 56 (A: BM 45674; B: BM 32299; C: BM 42083; None) ~ -144 SE 167 | 
+       sunset to moonset 18° VII 30 0
+       sunset to moonset 15° VIII 30 0
+ 12.0 n=2 ADART 5 66 (BM 35531 + 45706 + 46031; BM 45740; None) ~ AD -324B SE -13 | 
+       pass above η Geminorum IV 12 jupiter 5finger
+       pass above μ Geminorum IV 22 jupiter 4finger
+ 14.0 n=2 ADART 5 83 (BM 34944; None) ~ AD -189C SE 122 | 
+       first appearance Libra VII 1 mars
+       pass behind α Virginis VII 1 mars 2cubit

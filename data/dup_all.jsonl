@@ -1,0 +1,251 @@
+{"a": "X600001", "a_passage": 1, "b": "X600010", "b_passage": 7, "score": 13.5, "chain": ["sunset to moonset 13° VI 30 0", "sunset to moonset 16° VII 30 0"]}
+{"a": "X600001", "a_passage": 1, "b": "X500056", "b_passage": 1, "score": 15.0, "chain": ["sunset to moonset 16° VII 30 0", "sunrise to moonset 12° VII 14 0"]}
+{"a": "X600001", "a_passage": 1, "b": "X102880", "b_passage": 1, "score": 14.0, "chain": ["sunset to moonset 16° VII 30 0", "sunrise to moonset 12° VII 14 0"]}
+{"a": "X600002", "a_passage": 3, "b": "X301181", "b_passage": 0, "score": 8.0, "chain": ["sunset to moonrise 5° II 16 0", "moonrise to sunrise 15° II 27 0"]}
+{"a": "X600002", "a_passage": 3, "b": "X600054", "b_passage": 7, "score": 12.0, "chain": ["moonset to sunrise 4° II 14 20", "moonrise to sunrise 15° II 27 0"]}
+{"a": "X600002", "a_passage": 3, "b": "X600070", "b_passage": 14, "score": 12.5, "chain": ["sunset to moonset 17° XI 30 0", "sunset to moonset 13° XII 30 0"]}
+{"a": "X600002", "a_passage": 3, "b": "X600007", "b_passage": 9, "score": 13.5, "chain": ["sunset to moonset 13° XII 30 0", "moonrise to sunset 8° XII 14 0"]}
+{"a": "X600005", "a_passage": 1, "b": "X301081", "b_passage": 0, "score": 11.0, "chain": ["sunrise to moonset 5° VII 15 30", "sunset to moonrise 8° IV 16 30"]}
+{"a": "X600005", "a_passage": 1, "b": "X500038", "b_passage": 2, "score": 10.5, "chain": ["sunset to moonset 13° XI 30 0", "moonrise to sunrise 12° XI 27 0"]}
+{"a": "X600005", "a_passage": 5, "b": "X103224", "b_passage": 1, "score": 12.5, "chain": ["last appearance Aquarius X 23 mercury west", "first appearance Aquarius XI 11 mercury east"]}
+{"a": "X600005", "a_passage": 5, "b": "X500074", "b_passage": 0, "score": 9.5, "chain": ["pass above α Librae VII 17 mercury 14finger", "last appearance Aquarius X 23 mercury west"]}
+{"a": "X600007", "a_passage": 3, "b": "X600074", "b_passage": 3, "score": 21.5, "chain": ["pass below β Tauri venus 11⁄2cubit", "pass above ζ Tauri 16 venus 2cubit", "pass above η Geminorum 16 venus", "pass above μ Geminorum 16 venus 1cubit4finger"]}
+{"a": "X600007", "a_passage": 9, "b": "X600039", "b_passage": 10, "score": 12.5, "chain": ["sunset to moonset 24° II 30 0", "sunset to moonset 18° III 30 0"]}
+{"a": "X600007", "a_passage": 9, "b": "X600070", "b_passage": 14, "score": 15.0, "chain": ["sunset to moonset 13° XII 30 0", "sunrise to moonset 2° XII 14 30"]}
+{"a": "X600007", "a_passage": 9, "b": "X600040", "b_passage": 3, "score": 13.0, "chain": ["sunset to moonset 24° II 30 0", "sunset to moonset 18° III 30 0"]}
+{"a": "X600007", "a_passage": 9, "b": "X500050", "b_passage": 0, "score": 16.5, "chain": ["moonrise to sunset 3° VI 15 0", "sunset to moonrise 6° VI 16 0"]}
+{"a": "X600007", "a_passage": 9, "b": "X600063", "b_passage": 4, "score": 9.5, "chain": ["moonset to sunrise 9° X 14 0", "sunrise to moonset 5° XII 14 0"]}
+{"a": "X600007", "a_passage": 9, "b": "X202012", "b_passage": 0, "score": 12.5, "chain": ["sunset to moonset 17° X 30 0", "moonset to sunrise 9° X 14 0"]}
+{"a": "X600007", "a_passage": 9, "b": "X600137", "b_passage": 0, "score": 27.5, "chain": ["moonrise to sunrise 18° VIII 27 0", "sunset to moonset 22° IX 30 0", "moonrise to sunset 6° IX 30 30", "sunset to moonset 17° X 30 0"]}
+{"a": "X600009", "a_passage": 1, "b": "X600050", "b_passage": 1, "score": 11.0, "chain": ["first appearance Taurus I mercury west", "pass below β Tauri I mercury 11⁄2cubit"]}
+{"a": "X600009", "a_passage": 1, "b": "X600051", "b_passage": 2, "score": 11.0, "chain": ["first appearance Taurus I mercury west", "pass below β Tauri I mercury 11⁄2cubit"]}
+{"a": "X600009", "a_passage": 1, "b": "X500074", "b_passage": 0, "score": 11.5, "chain": ["first appearance Libra VII 7 mercury east", "last appearance Scorpius VIII 11 mercury east", "first appearance Capricorn IX 22 mercury west"]}
+{"a": "X600009", "a_passage": 1, "b": "X500066", "b_passage": 2, "score": 20.5, "chain": ["first appearance Taurus I mercury west", "pass below α Geminorum II mercury 4cubit", "last appearance Cancer II 27 mercury west", "last appearance Cancer IV mercury east", "last appearance Libra VI 10 mercury west"]}
+{"a": "X600009", "a_passage": 1, "b": "X600022", "b_passage": 4, "score": 11.0, "chain": ["first appearance Taurus I mercury west", "pass below β Tauri I mercury 11⁄2cubit"]}
+{"a": "X600010", "a_passage": 3, "b": "X600037", "b_passage": 1, "score": 13.5, "chain": ["first appearance Taurus I 7 mercury west", "pass above ζ Tauri I 25 mercury 15⁄6cubit"]}
+{"a": "X600010", "a_passage": 3, "b": "X500073", "b_passage": 16, "score": 14.0, "chain": ["first appearance Taurus I 7 mercury west", "pass below β Tauri I 25 mercury 1cubit4finger"]}
+{"a": "X600010", "a_passage": 7, "b": "X600054", "b_passage": 7, "score": 12.5, "chain": ["sunrise to moonset 5° III 15 30", "sunset to moonset 18° IV 30 0"]}
+{"a": "X600010", "a_passage": 7, "b": "X500038", "b_passage": 2, "score": 11.0, "chain": ["sunrise to moonset 2° VI 14 0", "sunset to moonset 18° VIII 30 0"]}
+{"a": "X600010", "a_passage": 7, "b": "X103460", "b_passage": 1, "score": 17.0, "chain": ["sunset to moonrise 3° IX 14 0", "sunrise to moonset 11° IX 14 0"]}
+{"a": "X600010", "a_passage": 7, "b": "X600045", "b_passage": 9, "score": 16.5, "chain": ["moonset to sunrise 8° V 14 0", "sunrise to moonset 8° V 15 0"]}
+{"a": "X600010", "a_passage": 7, "b": "X600178", "b_passage": 0, "score": 9.5, "chain": ["moonset to sunrise 8° V 14 0", "sunrise to moonset 8° V 15 0"]}
+{"a": "X600012", "a_passage": 3, "b": "X102613", "b_passage": 0, "score": 11.5, "chain": ["pass above α Leonis VI 17 mars 8finger", "pass above ρ Leonis VI 28 mars"]}
+{"a": "X600015", "a_passage": 2, "b": "X500069", "b_passage": 13, "score": 11.5, "chain": ["last appearance Gemini II 9 jupiter", "first appearance Gemini III jupiter"]}
+{"a": "X600015", "a_passage": 2, "b": "X600074", "b_passage": 1, "score": 8.0, "chain": ["last appearance Gemini II 9 jupiter", "first appearance Gemini III jupiter"]}
+{"a": "X600015", "a_passage": 4, "b": "X600022", "b_passage": 2, "score": 15.0, "chain": ["pass below η Piscium I venus", "pass below β Arietis I venus 5cubit", "pass below α Arietis II 4 venus"]}
+{"a": "X600015", "a_passage": 4, "b": "X600031", "b_passage": 3, "score": 11.0, "chain": ["pass below η Piscium I venus", "pass below β Arietis I venus 5cubit"]}
+{"a": "X600020", "a_passage": 5, "b": "X600168", "b_passage": 0, "score": 8.5, "chain": ["pass below α Geminorum II 17 venus 31⁄2cubit", "pass above α Leonis III 21 venus 2⁄3cubit"]}
+{"a": "X600020", "a_passage": 6, "b": "X500079", "b_passage": 3, "score": 9.5, "chain": ["last appearance Leo V 3 mercury west", "first appearance Sagittarius VIII 20 mercury west"]}
+{"a": "X600020", "a_passage": 15, "b": "X500030", "b_passage": 0, "score": 8.5, "chain": ["sunset to moonset 20° I 30 0", "sunset to moonset 14° VIII 30 0"]}
+{"a": "X600020", "a_passage": 15, "b": "X500057", "b_passage": 18, "score": 11.5, "chain": ["sunset to moonset 20° I 30 0", "sunset to moonset 17° VI 30 0"]}
+{"a": "X600022", "a_passage": 2, "b": "X600070", "b_passage": 4, "score": 11.0, "chain": ["pass below β Arietis XI 18 venus 31⁄2cubit", "pass below α Arietis XI 28 venus"]}
+{"a": "X600022", "a_passage": 2, "b": "X600054", "b_passage": 4, "score": 14.0, "chain": ["pass below α Arietis II venus 6cubit", "pass above α Tauri II 28 venus 2cubit"]}
+{"a": "X600026", "a_passage": 0, "b": "X600027", "b_passage": 1, "score": 11.5, "chain": ["last appearance Capricorn X 10 mercury west", "pass below β Capricorni XI mercury"]}
+{"a": "X600026", "a_passage": 0, "b": "X500079", "b_passage": 1, "score": 11.0, "chain": ["last appearance Capricorn X 10 mercury west", "pass below β Capricorni XI mercury"]}
+{"a": "X600027", "a_passage": 1, "b": "X500079", "b_passage": 1, "score": 13.0, "chain": ["last appearance Capricorn X 10 mercury west", "first appearance Aries XII₂ 6 mercury west"]}
+{"a": "X600028", "a_passage": 0, "b": "X500079", "b_passage": 3, "score": 12.5, "chain": ["pass above α Leonis IV 4 mercury", "first appearance Sagittarius IX 12 mercury east"]}
+{"a": "X600028", "a_passage": 0, "b": "X500079", "b_passage": 8, "score": 13.5, "chain": ["pass below β Geminorum IV 6 mars", "pass above α Leonis VI 3 mars"]}
+{"a": "X600029", "a_passage": 1, "b": "X500043", "b_passage": 0, "score": 10.5, "chain": ["sunrise to moonset 5° II 14 0", "moonrise to sunrise 14° VI 27 0"]}
+{"a": "X600029", "a_passage": 1, "b": "X600035", "b_passage": 13, "score": 13.0, "chain": ["sunset to moonset 12° VII 30 0", "sunset to moonrise 9° VIII 15 0", "moonset to sunrise 7° X 12 30"]}
+{"a": "X600029", "a_passage": 1, "b": "X600127", "b_passage": 0, "score": 11.0, "chain": ["moonrise to sunset 7° VII 14 30", "sunset to moonrise 1° VII 15 0"]}
+{"a": "X600031", "a_passage": 3, "b": "X600032", "b_passage": 3, "score": 20.5, "chain": ["pass below η Piscium I 4 venus 4cubit", "pass below α Arietis I 14 venus 6cubit"]}
+{"a": "X600031", "a_passage": 5, "b": "X600046", "b_passage": 6, "score": 17.0, "chain": ["moonrise to sunrise 15° IV 27 0", "sunset to moonset 12° VIII 30 0"]}
+{"a": "X600031", "a_passage": 5, "b": "X600032", "b_passage": 3, "score": 56.5, "chain": ["moonrise to sunset 6° IV 14 50", "moonset to sunrise 3° IV 14 20", "sunset to moonrise 4° IV 15 0", "sunrise to moonset 10° IV 15 0", "moonset to sunrise 8° VIII 14 20", "sunrise to moonset 7° VIII 15 0", "sunset to moonrise 6° VIII 16 0"]}
+{"a": "X600034", "a_passage": 0, "b": "X500057", "b_passage": 8, "score": 13.0, "chain": ["sunset to moonset 20° III 30 0", "sunset to moonset 15° VII 30 0"]}
+{"a": "X600034", "a_passage": 0, "b": "X500057", "b_passage": 16, "score": 12.5, "chain": ["sunset to moonset 20° III 30 0", "sunset to moonset 15° VII 30 0"]}
+{"a": "X600034", "a_passage": 0, "b": "X500074", "b_passage": 0, "score": 10.0, "chain": ["first appearance Gemini mercury west", "pass below β Geminorum 26 mercury 21⁄2cubit"]}
+{"a": "X600034", "a_passage": 0, "b": "X600171", "b_passage": 0, "score": 10.0, "chain": ["first appearance Gemini mercury west", "pass below β Geminorum 26 mercury 21⁄2cubit"]}
+{"a": "X600035", "a_passage": 5, "b": "X500073", "b_passage": 14, "score": 10.0, "chain": ["first appearance Aquarius IX 27 mercury west", "last appearance Pisces XII 10 mercury east"]}
+{"a": "X600035", "a_passage": 5, "b": "X500066", "b_passage": 1, "score": 11.5, "chain": ["first appearance Aquarius XI 7 mercury east", "last appearance Pisces XII 10 mercury east"]}
+{"a": "X600035", "a_passage": 13, "b": "X600078", "b_passage": 5, "score": 12.0, "chain": ["moonset to sunrise 6° V 13", "sunset to moonrise 7° V 15 0"]}
+{"a": "X600035", "a_passage": 13, "b": "X500057", "b_passage": 2, "score": 11.5, "chain": ["sunset to moonset 13° III 30 0", "sunset to moonset 15° IV 30 0"]}
+{"a": "X600036", "a_passage": 2, "b": "X600037", "b_passage": 0, "score": 11.5, "chain": ["pass above β Scorpii IX 21 venus 1cubit", "pass below β Capricorni XI 17 venus 11⁄2cubit"]}
+{"a": "X600037", "a_passage": 1, "b": "X600065", "b_passage": 0, "score": 10.0, "chain": ["first appearance Virgo VII 2 mercury east", "first appearance Capricorn IX 18 mercury west", "first appearance Capricorn IX 21 mercury east", "pass below β Capricorni XI 5 mercury 21⁄2cubit"]}
+{"a": "X600037", "a_passage": 4, "b": "X301224", "b_passage": 0, "score": 8.5, "chain": ["pass below β Tauri IV 7 mars 21⁄2cubit", "pass above ζ Tauri IV 12 mars"]}
+{"a": "X600037", "a_passage": 7, "b": "X500030", "b_passage": 0, "score": 9.5, "chain": ["sunset to moonset 16° II 30 0", "sunset to moonset 12° IV 30 0"]}
+{"a": "X600037", "a_passage": 7, "b": "X500040", "b_passage": 1, "score": 24.5, "chain": ["sunset to moonset 12° V 30 0", "moonrise to sunset 2° V 15 0", "sunset to moonrise 6° V 16 0"]}
+{"a": "X600037", "a_passage": 7, "b": "X500044", "b_passage": 0, "score": 10.0, "chain": ["sunset to moonrise 6° V 16 0", "moonrise to sunrise 14° V 16 0"]}
+{"a": "X600039", "a_passage": 10, "b": "X600040", "b_passage": 3, "score": 51.0, "chain": ["moonrise to sunset 14° I 13 0", "moonset to sunrise 6° I 13 20", "sunset to moonrise 1° I 14 30", "moonrise to sunrise 20° I 27 30", "sunset to moonset 24° II 30 0", "sunset to moonset 18° III 30 0", "moonset to sunrise 3° III 13 0"]}
+{"a": "X600039", "a_passage": 10, "b": "X600042", "b_passage": 0, "score": 9.5, "chain": ["sunrise to moonset 4° I 14 20", "moonrise to sunrise 12° II 27 0"]}
+{"a": "X600039", "a_passage": 10, "b": "X301322", "b_passage": 1, "score": 9.5, "chain": ["moonrise to sunset 6° VI 15 0", "moonrise to sunrise 21° VI 27 0"]}
+{"a": "X600042", "a_passage": 0, "b": "X500030", "b_passage": 0, "score": 9.0, "chain": ["sunset to moonset 20° III 30 0", "sunset to moonset 14° IV 30 0"]}
+{"a": "X600042", "a_passage": 0, "b": "X500038", "b_passage": 2, "score": 13.5, "chain": ["sunset to moonset 13° II 30 0", "moonrise to sunrise 12° II 27 0", "sunset to moonset 14° IV 30 0"]}
+{"a": "X600044", "a_passage": 2, "b": "X600083", "b_passage": 4, "score": 16.0, "chain": ["moonrise to sunrise 20° IV 27 0", "sunset to moonrise 5° IV 15 0"]}
+{"a": "X600045", "a_passage": 9, "b": "X600178", "b_passage": 0, "score": 20.0, "chain": ["moonrise to sunset 10° V 14 0", "moonset to sunrise 8° V 14 0", "sunset to moonrise 2° V 15 0", "sunrise to moonset 8° V 15 0"]}
+{"a": "X600046", "a_passage": 6, "b": "X600136", "b_passage": 2, "score": 12.0, "chain": ["moonrise to sunrise 15° III 28 0", "sunset to moonrise 10° IV 16 0"]}
+{"a": "X600048", "a_passage": 0, "b": "X500074", "b_passage": 0, "score": 8.0, "chain": ["first appearance Capricorn IX mercury west", "last appearance Aquarius X mercury west"]}
+{"a": "X600048", "a_passage": 0, "b": "X600074", "b_passage": 5, "score": 10.5, "chain": ["first appearance Gemini 26 mercury east", "first appearance Virgo VI mercury east", "first appearance Capricorn IX mercury west", "first appearance Capricorn X 15 mercury east"]}
+{"a": "X600048", "a_passage": 0, "b": "X600057", "b_passage": 4, "score": 11.0, "chain": ["first appearance Virgo VI mercury east", "pass above α Virginis VI mercury 11⁄2cubit"]}
+{"a": "X600048", "a_passage": 2, "b": "X600050", "b_passage": 5, "score": 16.0, "chain": ["pass below α Arietis V 23 mars 3cubit", "pass below η Tauri XII 2 mars"]}
+{"a": "X600048", "a_passage": 2, "b": "X600134", "b_passage": 0, "score": 13.5, "chain": ["pass below η Tauri XII 2 mars", "pass below β Tauri XII 12 mars 11⁄2cubit"]}
+{"a": "X600048", "a_passage": 4, "b": "X600050", "b_passage": 8, "score": 213.0, "chain": ["sunset to moonset 13° I 30 30", "moonset to sunrise 7° I 13 30", "sunrise to moonset 1° I 14 20", "moonrise to sunset 2° I 15 20", "sunset to moonrise 10° I 16 0", "moonrise to sunrise 14° I 27 30", "sunset to moonset 23° II 30 40", "moonset to sunrise 4° II 13 20", "sunrise to moonset 5° II 14 10", "sunset to moonset 15° V 30 0", "moonset to sunrise 5° V 14 0", "sunrise to moonset 8° V 15 0", "sunset to moonrise 9° V 16 0", "sunset to moonset 15° VI 30 30", "moonset to sunrise 12° VI 13 0", "moonrise to sunset 4° VI 14 0", "sunrise to moonset 4° VI 14 0", "sunset to moonrise 7° VI 15 30", "sunset to moonset 17° IX 30 30", "moonset to sunrise 16° IX 12 20", "moonrise to sunset 6° IX 13 30", "sunrise to moonset 2° IX 13 40", "sunset to moonrise 6° IX 14 0", "moonrise to sunrise 19° IX 27 30", "sunset to moonset 23° X 30 10", "moonset to sunrise 9° X 12 20"]}
+{"a": "X600048", "a_passage": 4, "b": "X600052", "b_passage": 0, "score": 14.5, "chain": ["sunset to moonset 15° V 30 0", "sunset to moonrise 9° V 16 0"]}
+{"a": "X600049", "a_passage": 4, "b": "X600172", "b_passage": 0, "score": 31.5, "chain": ["moonrise to sunrise 17° 27 30", "sunset to moonset 24° XII 30 10", "moonset to sunrise 6° XII 12 50", "moonrise to sunset 8° XII 13 0", "sunrise to moonset 5° XII 13 50"]}
+{"a": "X600050", "a_passage": 1, "b": "X600051", "b_passage": 2, "score": 17.0, "chain": ["first appearance Taurus I 2 mercury west", "pass above η Geminorum I 15 mercury 11⁄2cubit"]}
+{"a": "X600050", "a_passage": 8, "b": "X600052", "b_passage": 0, "score": 15.0, "chain": ["sunset to moonset 15° V 30 0", "sunset to moonrise 9° V 16 0"]}
+{"a": "X600052", "a_passage": 0, "b": "X600083", "b_passage": 4, "score": 11.0, "chain": ["sunrise to moonset 12° IV 15", "moonrise to sunrise 20° IV 27"]}
+{"a": "X600052", "a_passage": 0, "b": "X500038", "b_passage": 2, "score": 13.0, "chain": ["sunrise to moonset 12° IV 15", "sunset to moonset 15° V 30 0"]}
+{"a": "X600054", "a_passage": 3, "b": "X600055", "b_passage": 1, "score": 10.0, "chain": ["pass below β Arietis VI 12 jupiter 31⁄2cubit", "pass below α Arietis X 26 jupiter 5cubit"]}
+{"a": "X600054", "a_passage": 4, "b": "X600070", "b_passage": 4, "score": 9.5, "chain": ["pass below β Arietis XI 26 venus", "pass above α Tauri XII₂ 7 venus"]}
+{"a": "X600054", "a_passage": 7, "b": "X600080", "b_passage": 4, "score": 13.5, "chain": ["sunset to moonset 23° II 30 0", "moonset to sunrise 4° II 14"]}
+{"a": "X600054", "a_passage": 7, "b": "X500030", "b_passage": 0, "score": 12.0, "chain": ["sunset to moonset 10° VII 30 0", "moonrise to sunset 9° VII 13 0"]}
+{"a": "X600054", "a_passage": 7, "b": "X500040", "b_passage": 1, "score": 13.0, "chain": ["moonset to sunrise 4° II 14", "sunrise to moonset 6° II 15 0", "moonrise to sunrise 14° III 28 0"]}
+{"a": "X600054", "a_passage": 7, "b": "X500038", "b_passage": 1, "score": 8.5, "chain": ["sunset to moonset 18° IV 30 0", "moonrise to sunrise 9° VI 27 0"]}
+{"a": "X600056", "a_passage": 0, "b": "X500069", "b_passage": 13, "score": 9.5, "chain": ["last appearance Gemini jupiter", "first appearance Gemini III 9 jupiter"]}
+{"a": "X600060", "a_passage": 2, "b": "X500085", "b_passage": 2, "score": 10.0, "chain": ["pass above γ Capricorni XI 25 jupiter 1⁄2cubit", "pass above δ Capricorni XI 25 jupiter 1⁄2cubit"]}
+{"a": "X600061", "a_passage": 2, "b": "X600083", "b_passage": 3, "score": 16.5, "chain": ["pass below β Geminorum venus 3cubit", "pass below ε Leonis venus 31⁄2cubit", "pass below θ Leonis venus", "pass below γ Virginis venus 1cubit", "pass below δ Scorpii VI venus 10finger"]}
+{"a": "X600061", "a_passage": 4, "b": "X500084", "b_passage": 0, "score": 15.5, "chain": ["pass below α Leonis 1cubit", "first appearance Scorpius VIII mercury east", "pass behind β Scorpii VIII mercury 1cubit", "last appearance Pisces IX 27 mercury west"]}
+{"a": "X600063", "a_passage": 4, "b": "X600078", "b_passage": 2, "score": 9.5, "chain": ["pass above ζ Tauri mercury", "pass above μ Geminorum mercury", "pass below α Geminorum mercury 4cubit", "last appearance Gemini mercury west"]}
+{"a": "X600065", "a_passage": 0, "b": "X600074", "b_passage": 5, "score": 8.0, "chain": ["first appearance Virgo mercury east", "pass above α Virginis mercury", "first appearance Capricorn mercury west", "first appearance Capricorn mercury east"]}
+{"a": "X600065", "a_passage": 0, "b": "X500079", "b_passage": 1, "score": 8.5, "chain": ["first appearance Capricorn mercury west", "first appearance Capricorn mercury east", "pass below β Capricorni mercury 21⁄2cubit"]}
+{"a": "X600067", "a_passage": 0, "b": "X500044", "b_passage": 0, "score": 14.0, "chain": ["moonrise to sunrise 17° XII 27 0", "moonset to sunrise 5° XI 13 0"]}
+{"a": "X600068", "a_passage": 0, "b": "X500081", "b_passage": 4, "score": 9.5, "chain": ["last appearance Leo jupiter", "first appearance Leo V 21 jupiter"]}
+{"a": "X600069", "a_passage": 6, "b": "X500040", "b_passage": 1, "score": 13.5, "chain": ["moonset to sunrise 4° II 14 0", "moonrise to sunset 1° II 15 0", "sunset to moonrise 12° III 15 0"]}
+{"a": "X600069", "a_passage": 6, "b": "X301371", "b_passage": 0, "score": 13.0, "chain": ["moonset to sunrise 4° II 14 0", "moonrise to sunset 1° II 15 0"]}
+{"a": "X600070", "a_passage": 5, "b": "X301633", "b_passage": 0, "score": 18.0, "chain": ["first appearance Capricorn XI 10 mercury east", "pass behind β Capricorni XI 10 mercury 3cubit"]}
+{"a": "X600070", "a_passage": 5, "b": "X500074", "b_passage": 0, "score": 10.5, "chain": ["first appearance Libra VII 18 mercury east", "last appearance Scorpius VIII 16 mercury east", "last appearance Aquarius X 4 mercury west"]}
+{"a": "X600070", "a_passage": 14, "b": "X500041", "b_passage": 1, "score": 17.0, "chain": ["moonrise to sunset 5° VIII 13 0", "sunrise to moonset 13° VIII 13 0"]}
+{"a": "X600074", "a_passage": 6, "b": "X600075", "b_passage": 6, "score": 40.0, "chain": ["first appearance Gemini III 13 mercury east", "last appearance Gemini III 25 mercury east", "first appearance Leo IV 24 mercury west", "last appearance Virgo V 26 mercury west", "first appearance Sagittarius X 8 mercury east", "first appearance Aries XII 28 mercury west"]}
+{"a": "X600074", "a_passage": 6, "b": "X500054", "b_passage": 0, "score": 8.5, "chain": ["last appearance Virgo V 26 mercury west", "last appearance Libra VII 17 mercury east"]}
+{"a": "X600074", "a_passage": 6, "b": "X500079", "b_passage": 2, "score": 8.0, "chain": ["first appearance Virgo VI mercury east", "last appearance Capricorn IX 20 mercury west", "last appearance Aquarius XI 22 mercury east"]}
+{"a": "X600078", "a_passage": 5, "b": "X600079", "b_passage": 3, "score": 33.5, "chain": ["sunset to moonset 12° VII 30 0", "moonrise to sunset 7° VII 14 0", "moonset to sunrise 10° VII 14 0", "moonrise to sunrise 13° VII 28 0"]}
+{"a": "X600078", "a_passage": 5, "b": "X500042", "b_passage": 0, "score": 9.5, "chain": ["sunrise to moonset 1° IX 14 0", "moonrise to sunrise 11° IX 27 0"]}
+{"a": "X600078", "a_passage": 5, "b": "X500023", "b_passage": 0, "score": 14.5, "chain": ["moonrise to sunrise 16° VI 27 0", "sunset to moonset 12° VII 30 0"]}
+{"a": "X600078", "a_passage": 5, "b": "X201842", "b_passage": 0, "score": 10.0, "chain": ["sunrise to moonset 8° X 15", "sunset to moonrise 9° X 16 0"]}
+{"a": "X600078", "a_passage": 5, "b": "X301224", "b_passage": 0, "score": 11.5, "chain": ["moonrise to sunset 2° V 14 20", "sunset to moonrise 7° V 15 0"]}
+{"a": "X600080", "a_passage": 4, "b": "X301181", "b_passage": 0, "score": 13.0, "chain": ["moonset to sunrise 5° I 14 20", "moonrise to sunset 10° I 15 0"]}
+{"a": "X600083", "a_passage": 3, "b": "X500062", "b_passage": 18, "score": 13.0, "chain": ["pass below γ Virginis IV 18 venus 1cubit", "pass below α Librae V 18 venus 1cubit"]}
+{"a": "X600086", "a_passage": 1, "b": "X600087", "b_passage": 2, "score": 11.5, "chain": ["pass above η Geminorum IV 24 jupiter", "pass above γ Geminorum XII₂ 27 jupiter 3cubit"]}
+{"a": "X600086", "a_passage": 2, "b": "X600087", "b_passage": 3, "score": 10.5, "chain": ["first appearance Gemini II 11 venus west", "pass below θ Ophiuchi VII 1 venus"]}
+{"a": "X600087", "a_passage": 4, "b": "X500079", "b_passage": 3, "score": 8.0, "chain": ["first appearance Cancer III 19 mercury west", "first appearance Sagittarius VIII 8 mercury west"]}
+{"a": "X600089", "a_passage": 1, "b": "X500067", "b_passage": 1, "score": 8.0, "chain": ["first appearance Aquarius X 22 mercury west", "last appearance Pisces XI mercury west"]}
+{"a": "X600097", "a_passage": 0, "b": "X500040", "b_passage": 1, "score": 10.5, "chain": ["moonset to sunrise 6° XI 13", "sunrise to moonset 3° XI 14"]}
+{"a": "X600102", "a_passage": 0, "b": "X500040", "b_passage": 1, "score": 12.0, "chain": ["sunset to moonset 13° 30 0", "moonrise to sunset 7° 15 0"]}
+{"a": "X600102", "a_passage": 0, "b": "X500049", "b_passage": 0, "score": 11.0, "chain": ["sunset to moonset 13° 30 0", "moonrise to sunset 7° 15 0"]}
+{"a": "X600105", "a_passage": 0, "b": "X500030", "b_passage": 0, "score": 8.0, "chain": ["sunset to moonset 13° III 30 0", "moonrise to sunset 6° IV 30 0"]}
+{"a": "X600105", "a_passage": 0, "b": "X500043", "b_passage": 0, "score": 11.5, "chain": ["moonrise to sunset 4° III 14 0", "moonrise to sunrise 14° III 27 0"]}
+{"a": "X600105", "a_passage": 0, "b": "X600144", "b_passage": 0, "score": 9.5, "chain": ["sunset to moonrise 12° III 15 40", "moonrise to sunrise 14° III 27 0"]}
+{"a": "X600127", "a_passage": 0, "b": "X500013", "b_passage": 2, "score": 13.0, "chain": ["sunset to moonrise 1° 15 0", "moonrise to sunrise 13° 26 0"]}
+{"a": "X600137", "a_passage": 0, "b": "X500046", "b_passage": 0, "score": 9.5, "chain": ["moonrise to sunrise 18° 0", "sunset to moonset 17° X 0"]}
+{"a": "X600138", "a_passage": 0, "b": "X500041", "b_passage": 1, "score": 17.0, "chain": ["sunset to moonset 12° II 30 0", "moonrise to sunset 14° II 15 0"]}
+{"a": "X600138", "a_passage": 0, "b": "X500048", "b_passage": 0, "score": 16.5, "chain": ["sunset to moonset 12° II 30 0", "moonrise to sunset 14° II 15 0"]}
+{"a": "X600140", "a_passage": 0, "b": "X500038", "b_passage": 2, "score": 9.5, "chain": ["sunrise to moonset 1° 0", "moonrise to sunrise 18° 27 0"]}
+{"a": "X600140", "a_passage": 0, "b": "X500046", "b_passage": 0, "score": 12.5, "chain": ["sunrise to moonset 1° 0", "moonrise to sunrise 17° 0", "moonrise to sunrise 18° 27 0"]}
+{"a": "X600142", "a_passage": 0, "b": "X500030", "b_passage": 0, "score": 13.0, "chain": ["sunset to moonset 10° VIII 30 0", "moonset to sunrise 7° VIII 30 0"]}
+{"a": "X600152", "a_passage": 0, "b": "X500040", "b_passage": 1, "score": 10.5, "chain": ["moonrise to sunrise 12° 27 0", "sunset to moonset 21° XI 30 0"]}
+{"a": "X600165", "a_passage": 0, "b": "X500038", "b_passage": 2, "score": 17.0, "chain": ["sunrise to moonset 5° XI 14 0", "moonrise to sunrise 18° XI 27 0"]}
+{"a": "X600167", "a_passage": 0, "b": "X500046", "b_passage": 0, "score": 14.5, "chain": ["sunset to moonrise 5° 0", "moonrise to sunrise 21° 0", "sunset to moonset 11° 0"]}
+{"a": "X600167", "a_passage": 0, "b": "X500049", "b_passage": 0, "score": 9.0, "chain": ["sunset to moonrise 5° 0", "sunset to moonset 11° 0"]}
+{"a": "X600167", "a_passage": 0, "b": "X500051", "b_passage": 0, "score": 15.0, "chain": ["sunset to moonrise 5° 0", "moonrise to sunrise 21° 0", "sunset to moonset 11° 0"]}
+{"a": "X600172", "a_passage": 0, "b": "X600178", "b_passage": 0, "score": 9.0, "chain": ["moonrise to sunset 10° IV 14 0", "sunset to moonrise 2° IV 15 0"]}
+{"a": "X600178", "a_passage": 0, "b": "X500030", "b_passage": 0, "score": 15.0, "chain": ["moonset to sunrise 8° 0", "sunset to moonrise 2° 0", "sunrise to moonset 8° 0"]}
+{"a": "X600178", "a_passage": 0, "b": "X500046", "b_passage": 0, "score": 9.5, "chain": ["moonset to sunrise 8° 0", "sunrise to moonset 8° 0"]}
+{"a": "X600178", "a_passage": 0, "b": "X500049", "b_passage": 0, "score": 9.5, "chain": ["sunset to moonrise 2° 0", "sunrise to moonset 8° 0"]}
+{"a": "X500023", "a_passage": 0, "b": "X500051", "b_passage": 0, "score": 13.0, "chain": ["moonrise to sunrise 16° VI 27 0", "sunset to moonset 16° VIII 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500040", "b_passage": 1, "score": 8.0, "chain": ["sunset to moonset 13° 30 0", "sunset to moonset 12° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500046", "b_passage": 0, "score": 11.0, "chain": ["sunset to moonset 11° 30 0", "sunset to moonset 13° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500049", "b_passage": 0, "score": 10.0, "chain": ["sunset to moonset 14° 30 0", "sunset to moonset 11° 30 0", "moonrise to sunrise 18° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500056", "b_passage": 1, "score": 8.0, "chain": ["sunset to moonset 16° 30 0", "sunset to moonset 12° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500038", "b_passage": 2, "score": 9.0, "chain": ["sunset to moonset 12° 30 0", "sunset to moonset 13° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500042", "b_passage": 0, "score": 9.5, "chain": ["sunrise to moonset 1° 30 0", "moonrise to sunrise 11° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 2, "score": 9.0, "chain": ["sunset to moonset 16° 30 0", "sunset to moonset 16° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 5, "score": 10.5, "chain": ["sunset to moonset 16° 30 0", "sunset to moonset 16° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 7, "score": 9.5, "chain": ["sunset to moonset 13° 30 0", "sunset to moonset 13° 30 0", "sunset to moonset 12° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 11, "score": 9.0, "chain": ["sunset to moonset 16° 30 0", "sunset to moonset 12° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 8, "score": 8.0, "chain": ["sunset to moonset 14° 30 0", "sunset to moonset 11° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 10, "score": 10.5, "chain": ["sunset to moonset 20° 30 0", "sunset to moonset 14° 30 0"]}
+{"a": "X500030", "a_passage": 0, "b": "X500057", "b_passage": 18, "score": 9.5, "chain": ["sunset to moonset 20° 30 0", "sunset to moonset 14° 30 0"]}
+{"a": "X500037", "a_passage": 1, "b": "X500057", "b_passage": 11, "score": 17.0, "chain": ["sunset to moonset 13° III 30 0", "sunset to moonset 20° IV 30 0"]}
+{"a": "X500037", "a_passage": 1, "b": "X500057", "b_passage": 20, "score": 13.0, "chain": ["sunset to moonset 13° III 30 0", "sunset to moonset 21° XI 30 0"]}
+{"a": "X500038", "a_passage": 2, "b": "X500040", "b_passage": 1, "score": 8.0, "chain": ["sunset to moonset 13° 30 0", "moonrise to sunrise 12° 27 0"]}
+{"a": "X500040", "a_passage": 1, "b": "X500057", "b_passage": 20, "score": 12.0, "chain": ["sunset to moonset 13° X 30 0", "sunset to moonset 21° XI 30 0"]}
+{"a": "X500040", "a_passage": 1, "b": "X301411", "b_passage": 0, "score": 12.5, "chain": ["moonrise to sunset 9° X 13 0", "sunset to moonrise 3° X 14 0"]}
+{"a": "X500041", "a_passage": 1, "b": "X500048", "b_passage": 0, "score": 16.5, "chain": ["sunset to moonset 12° II 30 0", "moonrise to sunset 14° II 15 0"]}
+{"a": "X500041", "a_passage": 1, "b": "X500051", "b_passage": 0, "score": 9.5, "chain": ["sunset to moonrise 6° VIII 14 0", "sunrise to moonset 12° VIII 13 0"]}
+{"a": "X500042", "a_passage": 0, "b": "X500044", "b_passage": 0, "score": 9.5, "chain": ["sunset to moonrise 6° XI 14 0", "moonrise to sunrise 14° XI 27 0"]}
+{"a": "X500043", "a_passage": 0, "b": "X201933", "b_passage": 0, "score": 12.5, "chain": ["moonset to sunrise 6° VIII 14 0", "sunrise to moonset 8° VIII 15 0"]}
+{"a": "X500044", "a_passage": 0, "b": "X500050", "b_passage": 0, "score": 10.0, "chain": ["sunset to moonrise 6° 0", "moonrise to sunrise 14° 0"]}
+{"a": "X500046", "a_passage": 0, "b": "X500051", "b_passage": 0, "score": 16.5, "chain": ["moonset to sunrise 10° X 13 0", "moonrise to sunset 10° X 14 0"]}
+{"a": "X500046", "a_passage": 0, "b": "X500057", "b_passage": 2, "score": 10.0, "chain": ["sunset to moonset 13° VI 30 0", "sunset to moonset 15° IV 30 0"]}
+{"a": "X500046", "a_passage": 0, "b": "X500057", "b_passage": 11, "score": 12.0, "chain": ["sunset to moonset 20° IV 30 0", "sunset to moonset 13° VI 30 0"]}
+{"a": "X500048", "a_passage": 0, "b": "X201701", "b_passage": 0, "score": 9.5, "chain": ["sunset to moonrise 4° II 16 0", "sunset to moonrise 15° III 16 0"]}
+{"a": "X500049", "a_passage": 0, "b": "X500056", "b_passage": 1, "score": 16.5, "chain": ["sunset to moonset 16° VII 30 0", "moonset to sunrise 6° VII 13 0"]}
+{"a": "X500049", "a_passage": 0, "b": "X301440", "b_passage": 0, "score": 17.0, "chain": ["moonrise to sunrise 15° VIII 27 0", "sunset to moonset 13° IX 30 0"]}
+{"a": "X500049", "a_passage": 0, "b": "X201912", "b_passage": 1, "score": 12.5, "chain": ["moonset to sunrise 8° IV 12 0", "sunrise to moonset 6° IV 13 0"]}
+{"a": "X500049", "a_passage": 0, "b": "X300853", "b_passage": 0, "score": 16.5, "chain": ["moonset to sunrise 4° XI 14 0", "sunrise to moonset 7° XI 15 0"]}
+{"a": "X500050", "a_passage": 0, "b": "X102661", "b_passage": 0, "score": 8.0, "chain": ["sunrise to moonset 4° VII 14 0", "sunset to moonrise 15° X 15 0"]}
+{"a": "X500054", "a_passage": 2, "b": "X500071", "b_passage": 2, "score": 11.0, "chain": ["pass below η Tauri XII 1cubit", "pass above α Tauri XII 22⁄3cubit"]}
+{"a": "X500056", "a_passage": 1, "b": "X202250", "b_passage": 0, "score": 17.5, "chain": ["moonrise to sunrise 15° III 27 0", "moonrise to sunset 4° IV 14 0", "sunrise to moonset 4° IV 14 0"]}
+{"a": "X500056", "a_passage": 1, "b": "X301403", "b_passage": 1, "score": 12.0, "chain": ["moonrise to sunset 1° VIII 15 0", "sunset to moonrise 14° VIII 16 0"]}
+{"a": "X500056", "a_passage": 1, "b": "X102880", "b_passage": 1, "score": 14.0, "chain": ["sunset to moonset 16° VII 30 0", "sunrise to moonset 12° VII 14 0"]}
+{"a": "X500057", "a_passage": 8, "b": "X105670", "b_passage": 1, "score": 9.5, "chain": ["sunset to moonset 20° III 30 0", "sunset to moonset 25° XII 30 0"]}
+{"a": "X500057", "a_passage": 11, "b": "X301440", "b_passage": 0, "score": 10.5, "chain": ["sunset to moonset 18° VII 30 0", "sunset to moonset 15° VIII 30 0"]}
+{"a": "X500060", "a_passage": 3, "b": "X500071", "b_passage": 4, "score": 9.0, "chain": ["last appearance Leo V east", "first appearance Aquarius X 15 west"]}
+{"a": "X500060", "a_passage": 3, "b": "X500081", "b_passage": 1, "score": 8.0, "chain": ["last appearance Capricorn IX west", "first appearance Capricorn X 9 east"]}
+{"a": "X500060", "a_passage": 7, "b": "X500084", "b_passage": 1, "score": 11.5, "chain": ["first appearance Cancer III 27 east", "last appearance Leo V east"]}
+{"a": "X500061", "a_passage": 10, "b": "X500074", "b_passage": 0, "score": 8.0, "chain": ["last appearance Libra VI", "first appearance Libra VII 1"]}
+{"a": "X500066", "a_passage": 1, "b": "X500073", "b_passage": 14, "score": 11.5, "chain": ["first appearance Aquarius XI mercury east", "last appearance Pisces XII 10 mercury east"]}
+{"a": "X500066", "a_passage": 1, "b": "X500074", "b_passage": 0, "score": 9.5, "chain": ["first appearance Capricorn IX 6 mercury west", "last appearance Aquarius X 21 mercury west", "last appearance Pisces XII 10 mercury east"]}
+{"a": "X500066", "a_passage": 2, "b": "X500074", "b_passage": 0, "score": 14.5, "chain": ["last appearance Libra VI mercury west", "first appearance Libra VII 9 mercury east", "last appearance Scorpius VIII 12 mercury east", "last appearance Aquarius X 14 mercury west"]}
+{"a": "X500066", "a_passage": 3, "b": "X500079", "b_passage": 2, "score": 8.0, "chain": ["last appearance Capricorn IX 2 west", "first appearance Sagittarius IX 13 east"]}
+{"a": "X500066", "a_passage": 7, "b": "X500095", "b_passage": 0, "score": 14.5, "chain": ["last appearance Leo IV 12 west", "last appearance Virgo V 29 east"]}
+{"a": "X500066", "a_passage": 8, "b": "X500074", "b_passage": 0, "score": 10.0, "chain": ["pass below β Geminorum 26", "last appearance Leo V 22 mercury east"]}
+{"a": "X500067", "a_passage": 1, "b": "X500071", "b_passage": 4, "score": 11.5, "chain": ["first appearance Aquarius X mercury west", "last appearance Pisces XI 7 mercury west"]}
+{"a": "X500067", "a_passage": 2, "b": "X500076", "b_passage": 1, "score": 11.5, "chain": ["last appearance Leo IV 28 mercury east", "first appearance Libra VII 23 mercury east"]}
+{"a": "X500069", "a_passage": 7, "b": "X500085", "b_passage": 10, "score": 15.0, "chain": ["last appearance Libra VI 7 jupiter", "first appearance Libra VII 9 jupiter"]}
+{"a": "X500069", "a_passage": 32, "b": "X103242", "b_passage": 0, "score": 12.0, "chain": ["pass above η Geminorum IV 12 jupiter 5finger", "pass above μ Geminorum IV 22 jupiter 4finger"]}
+{"a": "X500069", "a_passage": 34, "b": "X500081", "b_passage": 4, "score": 13.5, "chain": ["last appearance Leo IV 17", "pass behind β Virginis IX 18"]}
+{"a": "X500071", "a_passage": 4, "b": "X500087", "b_passage": 0, "score": 13.5, "chain": ["first appearance Aquarius X 15 mercury west", "last appearance Pisces XII 25 mercury east"]}
+{"a": "X500073", "a_passage": 8, "b": "X500075", "b_passage": 1, "score": 8.0, "chain": ["last appearance Gemini VII jupiter", "first appearance Gemini III jupiter", "pass in front of α Geminorum XI jupiter"]}
+{"a": "X500086", "a_passage": 0, "b": "X201893", "b_passage": 1, "score": 14.0, "chain": ["first appearance Libra VII 1 mars", "pass behind α Virginis VII 1 mars 2cubit"]}
+{"a": "X102662", "a_passage": 0, "b": "X300900", "b_passage": 0, "score": 12.5, "chain": ["pass behind γ Geminorum VIII 16 moon 1cubit", "pass in front of α Virginis VIII 23 moon 2cubit"]}
+{"a": "X102702", "a_passage": 1, "b": "X301073", "b_passage": 0, "score": 10.5, "chain": ["pass in front of β Tauri 16 moon", "pass in front of α Geminorum 18 moon 11⁄2cubit"]}
+{"a": "X102782", "a_passage": 0, "b": "X103224", "b_passage": 1, "score": 10.0, "chain": ["pass in front of α Tauri XI 6 moon", "pass behind γ Virginis XI 16 moon"]}
+{"a": "X102812", "a_passage": 1, "b": "X201934", "b_passage": 0, "score": 15.0, "chain": ["pass in front of α Virginis X 19 moon 11⁄2cubit", "pass behind α Librae X 21 moon"]}
+{"a": "X102840", "a_passage": 0, "b": "X103731", "b_passage": 0, "score": 10.5, "chain": ["pass in front of γ Virginis VIII 21 moon 1⁄2cubit", "pass in front of α Librae VIII 24 moon 1⁄2cubit"]}
+{"a": "X102890", "a_passage": 0, "b": "X301401", "b_passage": 0, "score": 14.0, "chain": ["pass in front of ζ Tauri IV 23 moon 5⁄6cubit", "pass below α Geminorum IV 25 moon 41⁄2cubit"]}
+{"a": "X102890", "a_passage": 0, "b": "X301415", "b_passage": 0, "score": 11.5, "chain": ["pass in front of β Capricorni IV 12 moon 1cubit8finger", "pass below η Tauri IV 21 moon 2cubit8finger"]}
+{"a": "X103221", "a_passage": 0, "b": "X301321", "b_passage": 0, "score": 15.0, "chain": ["pass in front of δ Scorpii VI 3 moon", "pass behind θ Ophiuchi VI 5 moon"]}
+{"a": "X103242", "a_passage": 0, "b": "X301401", "b_passage": 0, "score": 10.0, "chain": ["pass behind δ Capricorni IV 14 moon 1cubit", "pass in front of α Tauri IV 22 moon 1cubit4finger"]}
+{"a": "X103721", "a_passage": 1, "b": "X103722", "b_passage": 0, "score": 19.0, "chain": ["pass behind β Geminorum 5 moon 1⁄2cubit", "pass behind α Virginis 12 moon 2cubit", "moonrise to sunset 13° 13 0"]}
+{"a": "X103780", "a_passage": 0, "b": "X300862", "b_passage": 0, "score": 11.0, "chain": ["pass in front of η Piscium VIII 10 moon", "pass below β Geminorum VIII 17 moon 1cubit"]}
+{"a": "X103811", "a_passage": 1, "b": "X301040", "b_passage": 0, "score": 15.0, "chain": ["pass behind β Scorpii VI 4 moon", "pass in front of θ Ophiuchi VI 5 moon"]}
+{"a": "X201701", "a_passage": 0, "b": "X201703", "b_passage": 1, "score": 29.0, "chain": ["moonset to sunrise 11° III 14 0", "sunset to moonrise 15° III 16 0", "pass in front of γ Capricorni III 16 moon 3cubit", "pass above α Tauri III 24 moon 5cubit"]}
+{"a": "X201705", "a_passage": 1, "b": "X201942", "b_passage": 1, "score": 17.0, "chain": ["pass behind α Scorpii VII 2 moon 2cubit", "pass behind θ Ophiuchi VII 3 moon 21⁄2cubit"]}
+{"a": "X201708", "a_passage": 0, "b": "X301633", "b_passage": 0, "score": 11.0, "chain": ["pass below β Virginis 22 moon 11⁄2cubit", "pass in front of α Virginis 24 moon 3cubit"]}
+{"a": "X201714", "a_passage": 1, "b": "X201715", "b_passage": 1, "score": 22.0, "chain": ["pass in front of γ Virginis 12 moon 3cubit", "pass in front of α Virginis 13 moon", "moonset to sunrise 1° 14", "sunrise to moonset 5° 15 40"]}
+{"a": "X201831", "a_passage": 1, "b": "X301561", "b_passage": 0, "score": 10.5, "chain": ["pass behind α Leonis 6 moon 2cubit", "pass behind β Virginis 8 moon 3cubit"]}
+{"a": "X201872", "a_passage": 0, "b": "X301332", "b_passage": 0, "score": 11.0, "chain": ["pass in front of θ Ophiuchi 19 moon", "pass below β Capricorni 23 moon"]}
+{"a": "X201982", "a_passage": 1, "b": "X301191", "b_passage": 0, "score": 12.0, "chain": ["moonrise to sunset 8° 14 30", "pass in front of β Capricorni 14 moon 2⁄3cubit"]}
+{"a": "X202001", "a_passage": 1, "b": "X202270", "b_passage": 0, "score": 11.0, "chain": ["pass in front of β Arietis 4 moon 1cubit6finger", "pass behind α Arietis 5 moon 2cubit"]}
+{"a": "X202100", "a_passage": 0, "b": "X301322", "b_passage": 1, "score": 8.0, "chain": ["pass in front of β Capricorni VI 8 moon", "pass in front of η Tauri VI 17 moon"]}
+{"a": "X202180", "a_passage": 0, "b": "X301342", "b_passage": 0, "score": 15.5, "chain": ["sunset to moonset 21° XII 30 0", "pass below β Arietis XII 2 moon 31⁄2cubit"]}
+{"a": "X202180", "a_passage": 0, "b": "X300862", "b_passage": 0, "score": 14.5, "chain": ["pass below β Geminorum VIII 17 moon 5cubit", "pass below ε Leonis VIII 19 moon"]}
+{"a": "X202220", "a_passage": 0, "b": "X301403", "b_passage": 1, "score": 14.0, "chain": ["pass behind γ Geminorum 11 moon", "pass behind β Geminorum 12 moon 11⁄2cubit"]}
+{"a": "X202250", "a_passage": 0, "b": "X301582", "b_passage": 1, "score": 17.0, "chain": ["pass behind β Librae IV 7 moon", "pass in front of θ Ophiuchi IV 9 moon 11⁄2cubit"]}
+{"a": "X202250", "a_passage": 0, "b": "X301401", "b_passage": 0, "score": 15.0, "chain": ["pass behind γ Virginis IV 4 moon", "pass behind α Virginis IV 5 moon cubit", "pass behind δ Capricorni IV 14 moon 5cubit"]}
+{"a": "X300771", "a_passage": 0, "b": "X301051", "b_passage": 0, "score": 22.5, "chain": ["pass behind δ Capricorni III 16 moon 21⁄2cubit", "pass in front of η Tauri III 23 moon 2cubit", "pass in front of β Tauri III 25 moon 21⁄2cubit"]}
+{"a": "X300771", "a_passage": 0, "b": "X301111", "b_passage": 0, "score": 13.0, "chain": ["pass in front of α Leonis 5 moon 21⁄2cubit", "pass in front of γ Virginis 8 moon"]}
+{"a": "X300780", "a_passage": 0, "b": "X301440", "b_passage": 0, "score": 9.5, "chain": ["pass in front of α Geminorum 20 moon 3cubit", "pass in front of ρ Leonis 24 moon 2cubit"]}
+{"a": "X300821", "a_passage": 0, "b": "X301073", "b_passage": 0, "score": 22.0, "chain": ["pass behind α Arietis VII 14 moon 2cubit", "pass in front of β Tauri VII 16 moon", "pass in front of η Geminorum VII 17 moon"]}
+{"a": "X300830", "a_passage": 0, "b": "X301081", "b_passage": 0, "score": 14.5, "chain": ["pass below η Piscium IV 18 moon 5cubit", "pass above α Tauri IV 21 moon"]}
+{"a": "X300900", "a_passage": 0, "b": "X301091", "b_passage": 0, "score": 11.5, "chain": ["pass in front of α Virginis VIII 23 moon", "pass above δ Capricorni IX 4 moon 21⁄2cubit"]}
+{"a": "X300931", "a_passage": 0, "b": "X301051", "b_passage": 0, "score": 10.0, "chain": ["pass in front of η Piscium V 16 moon 1cubit", "pass below α Geminorum V 23 moon"]}
+{"a": "X300931", "a_passage": 0, "b": "X301571", "b_passage": 0, "score": 13.0, "chain": ["pass behind α Virginis V 4 moon 21⁄2cubit", "pass behind β Librae V 6 moon 2cubit"]}
+{"a": "X300931", "a_passage": 0, "b": "X301612", "b_passage": 0, "score": 12.5, "chain": ["pass behind α Virginis V 4 moon 21⁄2cubit", "pass below α Geminorum V 23 moon", "pass behind β Geminorum VI 21 moon 11⁄2cubit"]}
+{"a": "X301051", "a_passage": 0, "b": "X301221", "b_passage": 0, "score": 9.0, "chain": ["pass in front of γ Virginis 9 moon", "pass above β Scorpii 13 moon 1cubit"]}
+{"a": "X301073", "a_passage": 0, "b": "X301342", "b_passage": 0, "score": 8.5, "chain": ["pass behind β Geminorum XII 8 moon", "pass in front of θ Ophiuchi XII 18 moon"]}
+{"a": "X301073", "a_passage": 0, "b": "X301322", "b_passage": 1, "score": 18.5, "chain": ["moonset to sunrise 12° VII 13 0", "pass in front of β Tauri VII 16 moon 1cubit", "pass in front of α Geminorum VII 18 moon"]}
+{"a": "X301073", "a_passage": 0, "b": "X301323", "b_passage": 0, "score": 18.5, "chain": ["moonset to sunrise 12° VII 13 0", "pass behind α Arietis VII 14 moon", "pass in front of α Geminorum VII 18 moon"]}
+{"a": "X301081", "a_passage": 0, "b": "X301632", "b_passage": 0, "score": 13.0, "chain": ["sunrise to moonset 5° 15 30", "sunset to moonrise 8° 16 30"]}
+{"a": "X301081", "a_passage": 0, "b": "X301416", "b_passage": 0, "score": 10.5, "chain": ["pass behind β Virginis VI 25 moon", "pass behind α Virginis VI 27 moon"]}
+{"a": "X301200", "a_passage": 0, "b": "X301371", "b_passage": 0, "score": 17.0, "chain": ["pass in front of γ Virginis V 2 moon 21⁄2cubit", "pass above α Librae V 5 moon"]}
+{"a": "X301222", "a_passage": 0, "b": "X301224", "b_passage": 0, "score": 17.5, "chain": ["pass below β Tauri 4 mars 21⁄2cubit", "pass in front of β Capricorni 11 moon 31⁄2cubit", "moonrise to sunset 2° 14 20"]}
+{"a": "X301231", "a_passage": 0, "b": "X301561", "b_passage": 0, "score": 17.5, "chain": ["pass in front of β Tauri V 21 moon 1cubit", "pass behind β Geminorum V 24 moon 21⁄2cubit"]}
+{"a": "X301231", "a_passage": 0, "b": "X301620", "b_passage": 1, "score": 17.5, "chain": ["pass in front of β Capricorni V 10 moon", "pass behind β Capricorni V 11 moon 21⁄2cubit"]}
+{"a": "X301321", "a_passage": 0, "b": "X301322", "b_passage": 1, "score": 37.5, "chain": ["sunset to moonset 8° VI 30 0", "pass behind θ Ophiuchi VI 5 moon 1cubit", "pass behind δ Capricorni VI 10 moon", "sunrise to moonset 10° VI 15 0", "sunset to moonrise 1° VI 16 40"]}
+{"a": "X301322", "a_passage": 1, "b": "X301323", "b_passage": 0, "score": 112.0, "chain": ["sunset to moonset 11° VII 30 30", "pass behind β Capricorni VII 6 moon 2cubit", "pass in front of γ Capricorni VII 7 moon 6finger", "moonset to sunrise 12° VII 13 0", "sunrise to moonset 1° VII 14 0", "moonrise to sunset 4° VII 15 0", "sunset to moonrise 5° VII 16 40", "pass in front of β Tauri VII 16 moon", "pass in front of α Geminorum VII 18 moon cubit", "pass behind β Geminorum VII 19 moon 21⁄2cubit", "pass in front of ε Leonis VII 20 moon 2cubit", "pass below θ Leonis VII 22 moon 51⁄2cubit", "pass behind β Virginis VII 23 moon 2cubit"]}
+{"a": "X301401", "a_passage": 0, "b": "X301582", "b_passage": 1, "score": 10.5, "chain": ["pass behind δ Capricorni IV 14 moon", "pass in front of α Tauri IV 22 moon"]}
+{"a": "X301416", "a_passage": 0, "b": "X301417", "b_passage": 0, "score": 14.0, "chain": ["pass above α Virginis VII 24 moon 21⁄2cubit", "pass below β Librae VII 26 moon"]}
+{"a": "X301431", "a_passage": 0, "b": "X301432", "b_passage": 0, "score": 8.5, "chain": ["first appearance Virgo V 3 mercury west", "last appearance Virgo V 18 mercury west"]}
+{"a": "X301632", "a_passage": 0, "b": "X301633", "b_passage": 0, "score": 45.0, "chain": ["pass below η Geminorum XII 5 moon 2cubit", "pass behind β Geminorum XII 7 moon 2⁄3cubit", "pass below ε Leonis XII 9 moon 61⁄2cubit", "sunrise to moonset 5° XII 15 30", "pass above β Scorpii XII 17 moon 1⁄2cubit"]}

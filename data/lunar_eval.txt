@@ -1,0 +1,70 @@
+X600001 ADART 6 1   HG-x (Musée des Antiqu goal=SE 75        sec0 items=10 months= 4 margin=   1.3 per_item=-2.11 => goal SE 359 II (text: II..XII) name-ok WRONG
+X600002 ADART 6 2   BM 34070 + 77239 + 772 goal=SE 79        sec1 items=70 months=13 margin=  11.0 per_item=-2.19 => goal SE 79 I (text: I..XII₂) name-ok OK
+X600005 ADART 6 5   BM 32154 + 32408       goal=SE 81        sec0 items=31 months= 5 margin=   1.9 per_item=-2.54 => goal SE -309 IV (text: IV..XII) name-ok WRONG
+X600007 ADART 6 7   BM 34625 + 34741 + 555 goal=SE 91        sec0 items=38 months=11 margin=   9.2 per_item=-1.98 => goal SE 91 I (text: I..XII) name-ok OK
+X600008 ADART 6 8   BM 55519               goal=SE 94        sec0 items=22 months= 7 margin=   2.4 per_item=-2.52 => goal SE 94 I (text: I..XI) name-ok OK
+X600009 ADART 6 9   BM 34691 + 45809       goal=SE 95        sec0 items=16 months= 6 margin=   0.5 per_item=-1.86 => goal SE 40 XII (text: I..X) name-differs WRONG
+X600010 ADART 6 10  BM 35388               goal=SE 96        sec1 items=59 months=12 margin=  15.6 per_item=-2.13 => goal SE 96 I (text: None..XII)  OK
+X600010 ADART 6 10  BM 35388               goal=SE 96        sec1 items= 6 months= 1 margin=   0.0 per_item=-1.64 => goal SE -203 II (text: XII..XII) name-differs WRONG
+X600014 ADART 6 14  BM 45787 + 46057       goal=SE 105       sec0 items=11 months= 3 margin=   0.5 per_item=-2.31 => goal SE 51 II (text: III..V) name-differs WRONG
+X600016 ADART 6 16  BM 32495 (+) 32504     goal=SE 107       sec1 items=11 months= 5 margin=   0.8 per_item=-2.08 => goal SE 179 XI (text: I..X) name-differs WRONG
+X600017 ADART 6 17  BM 35181               goal=SE 107       sec0 items= 9 months= 4 margin=   0.5 per_item=-1.93 => goal SE -188 XI (text: I..XII₂) name-differs WRONG
+X600020 ADART 6 20  BM 32222               goal=SE 108       sec1 items= 6 months= 1 margin=   0.8 per_item=-1.65 => goal SE None ? (text: XII₂..XII₂)  WRONG
+X600020 ADART 6 20  BM 32222               goal=SE 108       sec2 items=64 months=11 margin=  30.9 per_item=-2.15 => goal SE 118 II (text: I..XII) name-differs WRONG
+X600022 ADART 6 22  BM 34149               goal=SE 122       sec0 items=22 months= 4 margin=   0.1 per_item=-3.10 => goal SE None ? (text: IV..XI)  WRONG
+X600027 ADART 6 27  BM 45786 + 45909  + 46 goal=SE 129       sec1 items= 6 months= 1 margin=   0.1 per_item=-1.61 => goal SE 183 II (text: XII₂..XII₂) name-differs WRONG
+X600027 ADART 6 27  BM 45786 + 45909  + 46 goal=SE 129       sec2 items=13 months= 5 margin=   0.5 per_item=-2.50 => goal SE 75 I (text: I..V) name-ok WRONG
+X600029 ADART 6 29  BM 32293               goal=SE 134       sec1 items=35 months= 8 margin=   6.9 per_item=-2.01 => goal SE 134 II (text: I..XII) name-differs OK
+X600031 ADART 6 31  BM 34048               goal=SE 135       sec0 items=17 months= 3 margin=   3.9 per_item=-2.06 => goal SE 135 IV (text: IV..XII) name-ok OK
+X600032 ADART 6 32  BM 55560               goal=SE 135       sec0 items=10 months= 2 margin=   2.9 per_item=-1.65 => goal SE 135 IV (text: IV..VIII) name-ok OK
+X600034 ADART 6 34  BM 55533               goal=SE 139       sec0 items=16 months= 6 margin=   0.3 per_item=-2.27 => goal SE 139 II (text: II..XI) name-ok OK
+X600035 ADART 6 35  BM 34579 + 36006       goal=SE 140       sec2 items=50 months=11 margin=  12.2 per_item=-2.11 => goal SE 140 II (text: I..XII) name-differs OK
+X600037 ADART 6 37  BM 55515 + 55521       goal=SE 142       sec3 items=23 months= 6 margin=   3.0 per_item=-1.89 => goal SE 142 II (text: I..IX) name-differs OK
+X600039 ADART 6 39  BM 33823               goal=SE 144       sec1 items=48 months= 9 margin=   7.3 per_item=-2.30 => goal SE 144 I (text: I..XII) name-ok OK
+X600040 ADART 6 40  BM 34163               goal=SE 144       sec1 items=13 months= 5 margin=   0.0 per_item=-2.13 => goal SE 311 XII₂ (text: I..VI) name-differs WRONG
+X600042 ADART 6 42  BM 35587               goal=SE 150?      sec0 items=18 months= 4 margin=   3.3 per_item=-1.97 => goal SE 150 I (text: None..IV)  
+X600044 ADART 6 44  BM 45651               goal=SE 155       sec0 items=10 months= 2 margin=   3.3 per_item=-2.78 => goal SE None ? (text: I..IV)  WRONG
+X600045 ADART 6 45  BM 34932; BM 40866 + 4 goal=SE 158       sec1 items=12 months= 4 margin=   0.2 per_item=-2.66 => goal SE 223 VII (text: I..IX) name-differs WRONG
+X600046 ADART 6 46  BM 34603               goal=SE 160       sec1 items=25 months= 5 margin=   0.6 per_item=-2.90 => goal SE -194 IV (text: III..XII₂) name-differs WRONG
+X600047 ADART 6 47  BM 34037               goal=SE 167       sec0 items= 6 months= 2 margin=   1.1 per_item=-2.36 => goal SE -290 VII (text: III..IV) name-differs WRONG
+X600048 ADART 6 48  BM 34044               goal=SE 168       sec1 items=35 months= 8 margin=   3.0 per_item=-2.02 => goal SE 168 I (text: I..XI) name-ok OK
+X600049 ADART 6 49  BM 34595               goal=SE 168       sec0 items=10 months= 2 margin=   1.7 per_item=-2.87 => goal SE 127 II (text: None..XII)  WRONG
+X600050 ADART 6 50  BM 34615               goal=SE 168       sec1 items=39 months= 9 margin=   6.7 per_item=-2.08 => goal SE 168 I (text: I..X) name-ok OK
+X600052 ADART 6 52  BM 34145               goal=SE 170       sec0 items=24 months= 8 margin=   2.0 per_item=-2.54 => goal SE -16 III (text: None..XII)  WRONG
+X600054 ADART 6 54  BM 33472 + 33524 + 337 goal=SE 175       sec1 items=40 months= 7 margin=   4.4 per_item=-2.11 => goal SE 175 II (text: I..VIII) name-differs OK
+X600057 ADART 6 57  BM 35036 (+) 35334 + 3 goal=SE 181       sec0 items=14 months= 5 margin=   4.3 per_item=-2.46 => goal SE 181 III (text: III..XII) name-ok OK
+X600062 ADART 6 62  BM 34658 + 35787  (+)  goal=SE 186       sec0 items=14 months= 5 margin=   1.0 per_item=-2.98 => goal SE 131 II (text: III..None) name-differs WRONG
+X600063 ADART 6 63A BM 34646 + 35026       goal=SE 187       sec0 items= 8 months= 3 margin=   0.9 per_item=-3.30 => goal SE None ? (text: None..XII)  WRONG
+X600069 ADART 6 68  BM 38405               goal=SE 192       sec1 items=15 months= 2 margin=   0.4 per_item=-2.85 => goal SE None ? (text: II..III)  WRONG
+X600070 ADART 6 69  BM 34034               goal=SE 194       sec2 items= 6 months= 1 margin=   0.2 per_item=-1.52 => goal SE None ? (text: XII₂..XII₂)  WRONG
+X600070 ADART 6 69  BM 34034               goal=SE 194       sec3 items=60 months=12 margin=   4.6 per_item=-2.22 => goal SE 194 II (text: I..XII) name-differs OK
+X600075 ADART 6 74  BM 40086 + 40110       goal=SE 202       sec2 items=26 months= 6 margin=   4.7 per_item=-2.38 => goal SE -206 I (text: I..VIII) name-ok WRONG
+X600078 ADART 6 77  BM 35420               goal=SE 207       sec0 items=41 months=12 margin=   6.0 per_item=-2.24 => goal SE 207 I (text: I..XII) name-ok OK
+X600079 ADART 6 78  BM 45773               goal=SE 207       sec0 items=12 months= 4 margin=   0.3 per_item=-2.68 => goal SE 138 VII (text: I..XII) name-differs WRONG
+X600080 ADART 6 79  BM 33457 + 47916       goal=SE 211       sec0 items=22 months= 6 margin=   3.7 per_item=-2.52 => goal SE 79 IV (text: I..X) name-differs WRONG
+X600083 ADART 6 82  CBS 17                 goal=SE 225       sec0 items=15 months= 1 margin=  26.5 per_item=-1.48 => goal SE None ? (text: IV..IV)  WRONG
+X600089 ADART 6 88  BM 35317               goal=SE 245       sec1 items= 7 months= 2 margin=   0.2 per_item=-2.64 => goal SE 174 XII (text: I..XI) name-differs WRONG
+X600100 ADART 6 98  BM 32426               goal=?            sec0 items= 6 months= 3 margin=   0.1 per_item=-1.73 => goal SE -242 III (text: None..XI)  
+X600102 ADART 6 100 BM 32457               goal=?            sec0 items= 7 months= 3 margin=   0.0 per_item=-1.98 => goal SE -61 III (text: None..None)  
+X600103 ADART 6 101 BM 32512               goal=?            sec0 items= 8 months= 4 margin=   0.2 per_item=-2.76 => goal SE 117 II (text: IV..VII) name-differs 
+X600105 ADART 6 103 BM 32547               goal=?            sec0 items= 7 months= 3 margin=   0.7 per_item=-2.43 => goal SE None ? (text: III..VIII)  
+X600109 ADART 6 107 BM 32941               goal=?            sec0 items= 8 months= 4 margin=   0.6 per_item=-2.04 => goal SE -152 V (text: None..XI)  
+X600113 ADART 6 111 BM 33604               goal=?            sec0 items= 6 months= 2 margin=   0.1 per_item=-1.63 => goal SE 191 VI (text: V..VI) name-differs 
+X600115 ADART 6 113 BM 33756               goal=?            sec0 items= 6 months= 2 margin=   0.2 per_item=-1.57 => goal SE None ? (text: None..VI)  
+X600117 ADART 6 115 BM 34132               goal=?            sec0 items= 8 months= 2 margin=   1.2 per_item=-1.66 => goal SE -257 IV (text: None..IV)  
+X600119 ADART 6 117 BM 34238               goal=?            sec0 items= 6 months= 2 margin=   0.1 per_item=-1.81 => goal SE -43 VI (text: VII..VIII) name-differs 
+X600122 ADART 6 120 BM 34301               goal=?            sec0 items=10 months= 2 margin=   1.5 per_item=-2.35 => goal SE None ? (text: None..VI)  
+X600126 ADART 6 124 BM 34378               goal=?            sec0 items= 6 months= 1 margin=   0.3 per_item=-1.73 => goal SE None ? (text: III..III)  
+X600127 ADART 6 125 BM 34397               goal=?            sec0 items=10 months= 2 margin=   0.2 per_item=-2.77 => goal SE -101 VIII (text: None..XII₂)  
+X600130 ADART 6 128 BM 34430               goal=?            sec0 items= 6 months= 3 margin=   0.0 per_item=-3.50 => goal SE 159 VIII (text: VIII..XI) name-ok 
+X600132 ADART 6 130 BM 34631               goal=?            sec0 items= 9 months= 4 margin=   0.1 per_item=-2.06 => goal SE 200 IV (text: III..X) name-differs 
+X600137 ADART 6 135 BM 34906               goal=?            sec0 items= 8 months= 3 margin=   0.9 per_item=-2.39 => goal SE 60 IV (text: None..X)  
+X600138 ADART 6 136 BM 34956               goal=?            sec0 items= 6 months= 2 margin=   0.1 per_item=-1.76 => goal SE 14 XII (text: None..II)  
+X600142 ADART 6 140 BM 35223               goal=?            sec0 items=11 months= 4 margin=   0.4 per_item=-2.42 => goal SE -28 VI (text: VII..XII) name-differs 
+X600151 ADART 6 149 BM 37005               goal=?            sec0 items= 6 months= 2 margin=   0.0 per_item=-1.71 => goal SE None ? (text: XII..None)  
+X600165 ADART 6 163 BM 45609               goal=?            sec0 items=36 months= 9 margin=   5.2 per_item=-2.73 => goal SE 255 II (text: II..XII₂) name-ok 
+X600166 ADART 6 164 BM 45815               goal=?            sec0 items=10 months= 4 margin=   1.3 per_item=-2.22 => goal SE 166 VII (text: VII..XII) name-ok 
+X600167 ADART 6 165 BM 45824               goal=?            sec0 items= 8 months= 4 margin=   0.1 per_item=-2.03 => goal SE -184 III (text: None..XII)  
+X600169 ADART 6 167 BM 45880               goal=?            sec0 items= 7 months= 3 margin=   0.1 per_item=-1.61 => goal SE 211 VII (text: VI..XI) name-differs 
+X600172 ADART 6 170 BM 46103               goal=?            sec0 items=17 months= 4 margin=   0.9 per_item=-3.06 => goal SE -19 IV (text: None..XII)  
+X600178 ADART 6 176 CBS 717                goal=?            sec0 items= 7 months= 2 margin=   0.0 per_item=-2.59 => goal SE -189 V (text: None..IX)  
