@@ -291,7 +291,8 @@ function lunarSix(root) {
     const place = (label, deg) => {
       const rad = deg * Math.PI / 180;
       label.setAttribute("x", cx - (r + 24) * Math.cos(rad));
-      label.setAttribute("y", cy - (r + 24) * Math.sin(rad) + 4);
+      // A name on the horizon line moves below it, so that the line does not cross the name.
+      label.setAttribute("y", cy - (r + 24) * Math.sin(rad) + (deg % 180 === 0 ? 18 : 4));
       label.setAttribute("text-anchor", deg > 90 ? "start" : "end");
     };
     place(sunLabel, c.sun);
